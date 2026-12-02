@@ -11,6 +11,8 @@
      click_phone       klik op een tel: link
      click_whatsapp    klik op een wa.me link
      click_email       klik op een mailto: link
+     CLARITY_ID     Microsoft Clarity project-ID (heatmaps + opnames). Krijgt
+                    dezelfde cookiekeuze door als Google.
 */
 (function () {
   'use strict';
@@ -24,7 +26,24 @@
     click_whatsapp: ''
   };
 
+  var CLARITY_ID = 'zmsckuskcs';
+
   var CONSENT_KEY = 'bl-consent';
+
+  /* Microsoft Clarity: laadt altijd, maar plaatst pas cookies na 'Akkoord'.
+     Zonder toestemming telt Clarity elke paginaweergave los (geen cookies). */
+  if (CLARITY_ID) {
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+      t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, 'clarity', 'script', CLARITY_ID);
+  }
+  function clarityConsent(value) {
+    if (!CLARITY_ID || !window.clarity) return;
+    var v = value === 'granted' ? 'granted' : 'denied';
+    window.clarity('consentv2', { ad_Storage: v, analytics_Storage: v });
+  }
   if (!GA4_ID && !ADS_ID) {
     window.blTrack = function () {};
     return;
@@ -51,6 +70,7 @@
   }
   function applyConsent(value) {
     var granted = value === 'granted' ? 'granted' : 'denied';
+    clarityConsent(value);
     gtag('consent', 'update', {
       ad_storage: granted,
       ad_user_data: granted,
@@ -78,6 +98,7 @@
   window.blTrack = function (name, params) {
     params = params || {};
     gtag('event', name, params);
+    if (CLARITY_ID && window.clarity) window.clarity('event', name);
     if (name.indexOf('lead_') === 0) gtag('event', 'generate_lead', { lead_type: name });
     var label = ADS_LABELS[name];
     if (ADS_ID && label) gtag('event', 'conversion', { send_to: ADS_ID + '/' + label });
