@@ -5,14 +5,172 @@
     {
       "source": "/assets/img/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=2592000" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, stale-while-revalidate=2592000"
+        }
       ]
     },
     {
       "source": "/assets/(css|js)/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=3600, stale-while-revalidate=604800" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, stale-while-revalidate=604800"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/over-ons-2",
+      "destination": "/over-ons/",
+      "permanent": true
+    },
+    {
+      "source": "/over-ons-2/",
+      "destination": "/over-ons/",
+      "permanent": true
+    },
+    {
+      "source": "/over",
+      "destination": "/over-ons/",
+      "permanent": true
+    },
+    {
+      "source": "/over/",
+      "destination": "/over-ons/",
+      "permanent": true
+    },
+    {
+      "source": "/werk",
+      "destination": "/cases/",
+      "permanent": true
+    },
+    {
+      "source": "/werk/",
+      "destination": "/cases/",
+      "permanent": true
+    },
+    {
+      "source": "/work",
+      "destination": "/cases/",
+      "permanent": true
+    },
+    {
+      "source": "/work/",
+      "destination": "/cases/",
+      "permanent": true
+    },
+    {
+      "source": "/aanpak",
+      "destination": "/diensten/",
+      "permanent": true
+    },
+    {
+      "source": "/aanpak/",
+      "destination": "/diensten/",
+      "permanent": true
+    },
+    {
+      "source": "/vloerenspecialist22",
+      "destination": "/cases/vloerenspecialist/",
+      "permanent": true
+    },
+    {
+      "source": "/vloerenspecialist22/",
+      "destination": "/cases/vloerenspecialist/",
+      "permanent": true
+    },
+    {
+      "source": "/interlude09",
+      "destination": "/cases/interlude/",
+      "permanent": true
+    },
+    {
+      "source": "/interlude09/",
+      "destination": "/cases/interlude/",
+      "permanent": true
+    },
+    {
+      "source": "/fysio-fit-hilvarenbeek",
+      "destination": "/cases/fysiofit-hilvarenbeek/",
+      "permanent": true
+    },
+    {
+      "source": "/fysio-fit-hilvarenbeek/",
+      "destination": "/cases/fysiofit-hilvarenbeek/",
+      "permanent": true
+    },
+    {
+      "source": "/website-laten-maken",
+      "destination": "/website-laten-maken-tilburg/",
+      "permanent": true
+    },
+    {
+      "source": "/website-laten-maken/",
+      "destination": "/website-laten-maken-tilburg/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-W-KBES-ME-49302",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/contact-W-KBES-ME-49302/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/index-W-KBES-ME-49302",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/index-W-KBES-ME-49302/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/over-ons-W-KBES-ME-49302",
+      "destination": "/over-ons/",
+      "permanent": true
+    },
+    {
+      "source": "/over-ons-W-KBES-ME-49302/",
+      "destination": "/over-ons/",
+      "permanent": true
+    },
+    {
+      "source": "/cases/meridian-advies",
+      "destination": "/cases/",
+      "permanent": true
+    },
+    {
+      "source": "/cases/meridian-advies/",
+      "destination": "/cases/",
+      "permanent": true
+    },
+    {
+      "source": "/cases/northlane",
+      "destination": "/cases/",
+      "permanent": true
+    },
+    {
+      "source": "/cases/northlane/",
+      "destination": "/cases/",
+      "permanent": true
     }
   ]
 }
