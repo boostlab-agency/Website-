@@ -151,6 +151,26 @@
       "source": "/over-ons-W-KBES-ME-49302/",
       "destination": "/over-ons/",
       "permanent": true
+    },
+    {
+      "source": "/cases/meridian-advies",
+      "destination": "/cases/",
+      "permanent": true
+    },
+    {
+      "source": "/cases/meridian-advies/",
+      "destination": "/cases/",
+      "permanent": true
+    },
+    {
+      "source": "/cases/northlane",
+      "destination": "/cases/",
+      "permanent": true
+    },
+    {
+      "source": "/cases/northlane/",
+      "destination": "/cases/",
+      "permanent": true
     }
   ]
 }
