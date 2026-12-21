@@ -4,416 +4,493 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jip Sanders van Well | Portfolio</title>
-<meta name="description" content="Portfolio van Jip Sanders van Well, branding specialist uit Tilburg. Merkidentiteiten, brandbooks, signing en websites voor onder meer Mondiaen, De Cocon en De Vlashof.">
+<meta name="description" content="Portfolio van Jip Sanders van Well, branding specialist en designer uit Tilburg. Rebrandingtrajecten, merksessies, campagnes, websites en tools gebouwd met AI.">
 <meta property="og:title" content="Jip Sanders van Well | Portfolio">
-<meta property="og:description" content="Branding specialist uit Tilburg. Merken, brandbooks, signing en websites.">
-<meta property="og:image" content="https://boostlab-agency.nl/assets/img/portfolio-jip/cocon-cover.jpg">
+<meta property="og:description" content="Branding specialist en designer die bouwt met AI. Rebrandings, merksessies, campagnes en websites.">
+<meta property="og:image" content="https://boostlab-agency.nl/assets/img/pj2/c2-14.jpg">
 <meta property="og:url" content="https://boostlab-agency.nl/portfolio-jip/">
 <meta property="og:type" content="profile">
 <link rel="canonical" href="https://boostlab-agency.nl/portfolio-jip/">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23F3F3F1%22/><text x=%2250%22 y=%2272%22 font-family=%22Arial%22 font-weight=%22700%22 font-size=%2264%22 text-anchor=%22middle%22 fill=%22%23111110%22>j</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2224%22 fill=%22%230B0B0C%22/><circle cx=%2250%22 cy=%2250%22 r=%2222%22 fill=%22%23FF5B14%22/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap">
 <script src="/assets/js/tracking.js" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Jip Sanders van Well","givenName":"Jip","familyName":"Sanders van Well","jobTitle":"Branding specialist","email":"mailto:jip@boostlab-agency.nl","telephone":"+31642822966","address":{"@type":"PostalAddress","addressLocality":"Tilburg","addressCountry":"NL"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Avans Hogeschool"},"url":"https://boostlab-agency.nl/portfolio-jip/","image":"https://boostlab-agency.nl/assets/img/portfolio-jip/jip-portret.webp"}</script>
 <style>
-:root{--bg:#F3F3F1;--ink:#111110;--grey:#86857F;--line:#DAD9D3;--acc:#FF5B14;--gut:clamp(16px,2.4vw,36px)}
+:root{--bg:#0B0B0C;--panel:#131315;--panel2:#18181B;--ink:#F2F1EE;--grey:#8E8C87;--dim:#3B3A38;--line:rgba(255,255,255,.09);--acc:#FF5B14;--acc2:#FF8A3D;--deep:#7A1C05;--gut:clamp(16px,3vw,44px);--r:28px}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+html{overflow-x:clip}
 body{background:var(--bg);color:var(--ink);font-family:'Archivo',Arial,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit;text-decoration:none}
-:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-.wrap{padding-inline:var(--gut)}
-.label{font-size:13px;color:var(--grey)}
-h2{font-weight:600;letter-spacing:-.045em;line-height:.95}
-.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--bg);padding:.8em 1em;z-index:300}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1380px;margin-inline:auto;padding-inline:var(--gut)}
+.kick{font-size:13px;color:var(--grey);margin-bottom:14px}
+.kick b{color:var(--acc);font-weight:500}
+h2{font-weight:500;font-size:clamp(38px,5.6vw,92px);letter-spacing:-.045em;line-height:.98}
+h3{font-weight:500;font-size:clamp(34px,4.4vw,68px);letter-spacing:-.04em;line-height:1}
+.panel{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--r)}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.skip{position:absolute;left:-999px;top:0;background:var(--acc);color:#fff;padding:.8em 1em;z-index:300}
 .skip:focus{left:1rem;top:1rem}
-
-/* header */
-.top{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:flex-start;padding:18px var(--gut);font-size:13px;line-height:1.2;mix-blend-mode:multiply}
-.top .me{font-weight:700;letter-spacing:-.01em}
-.top nav{display:flex;gap:22px}
-.top nav a{color:var(--grey)}
-.top nav a:hover,.top nav a[aria-current]{color:var(--ink)}
-
-/* hero */
-.hero{min-height:100svh;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:end;gap:var(--gut);padding:90px var(--gut) 0;position:relative}
-.hero__txt{padding-bottom:clamp(20px,3vw,40px)}
-.hero h1{font-weight:600;font-size:clamp(40px,6.6vw,132px);letter-spacing:-.06em;line-height:.86;white-space:nowrap}
-.hero h1 span{display:block}
-.bio{max-width:40ch;font-size:clamp(16px,1.25vw,19px);line-height:1.45;margin-bottom:clamp(28px,4vw,56px)}
-.bio .label{display:block;margin-bottom:10px}
-.hero__img{align-self:end;justify-self:center;width:100%;max-width:640px}
-.hero__img img{width:100%;-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,#000 80%,transparent 100%)}
-
-/* overview */
-.ov{padding-block:clamp(80px,10vw,150px) clamp(40px,6vw,80px)}
-.sec-h{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:clamp(24px,3vw,40px)}
-.sec-h h2{font-size:clamp(40px,5.4vw,96px)}
-.ix{display:grid;grid-template-columns:96px minmax(0,1.2fr) minmax(0,1fr) 140px;gap:20px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
-.ix:last-child{border-bottom:1px solid var(--line)}
-.ix__img{aspect-ratio:4/3;overflow:hidden;background:#E6E5E0}
-.ix__img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
-.ix__t{font-size:clamp(20px,2vw,30px);font-weight:600;letter-spacing:-.03em}
-.ix__w,.ix__y{color:var(--grey);font-size:14px}
-.ix__y{text-align:right}
-.ix:hover .ix__img img{transform:scale(1.06)}
-.ix:hover .ix__t{color:var(--acc)}
-
-/* project */
-.proj{padding-top:clamp(70px,9vw,130px)}
-.proj__head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(24px,4vw,72px);margin-bottom:clamp(28px,3.5vw,48px)}
-.proj h2{font-size:clamp(40px,6vw,104px);grid-column:1/-1}
-.meta{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;align-content:start;font-size:14px}
-.meta dt{color:var(--grey);font-size:13px}
-.proj__txt{max-width:62ch}
-.proj__txt p+p{margin-top:.9em}
-.more{border-bottom:1px solid var(--ink);padding-bottom:2px}
-.more:hover{color:var(--acc);border-color:var(--acc)}
-.strip{display:flex;gap:clamp(8px,1vw,14px);overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--gut);scrollbar-width:none;scroll-padding-inline:var(--gut)}
-.strip::-webkit-scrollbar{display:none}
-.strip figure{flex:none;scroll-snap-align:start}
-.strip img{height:clamp(260px,58vh,620px);width:auto;max-width:none;background:#E6E5E0}
-.strip figcaption{font-size:13px;color:var(--grey);padding-top:8px}
-.strip__nav{display:flex;justify-content:space-between;align-items:center;padding-top:10px;font-size:13px;color:var(--grey)}
-.strip__nav button{font:inherit;font-size:18px;width:44px;height:44px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer;margin-left:8px;border-radius:50%}
-.strip__nav button:hover{border-color:var(--ink)}
-
-/* clients */
-.cl{padding-top:clamp(90px,11vw,160px)}
-.cl p.intro{max-width:52ch;margin-bottom:28px}
-.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,24px)}
-.cards img{aspect-ratio:4/3;object-fit:cover;width:100%;margin-bottom:10px;transition:filter .3s}
-.cards b{display:block;font-weight:600;font-size:15px;letter-spacing:-.01em}
-.cards span{font-size:13px;color:var(--grey)}
-.cards a:hover b{color:var(--acc)}
-
-/* over */
-.over{padding-top:clamp(90px,11vw,160px)}
-.over__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,72px)}
-.over__lead{font-size:clamp(22px,2.3vw,34px);line-height:1.25;letter-spacing:-.02em;font-weight:500}
-.over__txt p+p{margin-top:.9em}
-.cv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,72px);margin-top:clamp(40px,5vw,72px)}
-.cv h3{font-size:13px;font-weight:400;color:var(--grey);margin-bottom:8px}
-.cv ul{list-style:none}
-.cv li{display:grid;grid-template-columns:118px minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid var(--line);font-size:15px}
-.cv li span{color:var(--grey);font-size:14px}
-.cv li small{display:block;color:var(--grey);font-size:14px}
-.tools{margin-top:28px}
-
-/* contact */
-.contact{padding-top:clamp(100px,13vw,200px)}
-.contact .mail{display:inline-block;font-weight:600;font-size:clamp(34px,7.4vw,132px);letter-spacing:-.055em;line-height:.95;word-break:break-word}
-.contact .mail:hover{color:var(--acc)}
-.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;padding:clamp(50px,6vw,90px) var(--gut) 24px;font-size:13px;color:var(--grey)}
-.foot a:hover{color:var(--ink)}
-
-/* cookiemelding (tracking.js) */
-.consent-bar{position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:9999;max-width:540px;margin-inline:auto;padding:16px 18px;background:#fff;color:var(--ink);border:1px solid var(--line);font-size:14px;line-height:1.5;box-shadow:0 12px 40px rgba(0,0,0,.08)}
-.consent-bar p{margin:0 0 12px}
-.consent-bar__actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
-.consent-bar__btn{cursor:pointer;border:0;padding:10px 16px;font:inherit;font-size:13px;font-weight:600;background:var(--ink);color:#fff;border-radius:100px}
-.consent-bar__btn--ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-
-@media (max-width:860px){
-  .hero{grid-template-columns:1fr;padding-top:70px}
-  .hero__img{grid-row:1;max-width:420px}
-  .hero__txt{padding-bottom:28px}
-  .hero h1{font-size:11.4vw}
-  .ix{grid-template-columns:72px minmax(0,1fr);gap:4px 14px}
-  .ix__img{grid-row:span 2}
-  .ix__w{grid-column:2}
-  .ix__y{display:none}
-  .proj__head,.over__grid,.cv{grid-template-columns:1fr}
-  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .strip img{height:clamp(220px,46vh,420px)}
-}
 </style>
 </head>
 <body>
 <a href="#werk" class="skip">Direct naar het werk</a>
 
-<header class="top">
-  <a class="me" href="#top">Jip<br>Sanders van Well</a>
-  <nav aria-label="Pagina"><a href="#werk">Werk</a><a href="#over">Over</a><a href="#contact">Contact</a></nav>
-</header>
+<style>
+.nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:4px;padding:6px;border-radius:100px;background:rgba(24,24,27,.62);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);font-size:14px}
+.nav .dot{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 35%,var(--acc2),var(--acc) 45%,var(--deep));margin-right:6px}
+.nav a{padding:8px 14px;border-radius:100px;color:#CFCDC8;transition:background .2s,color .2s}
+.nav a:hover{background:rgba(255,255,255,.07);color:#fff}
+.nav a.mail{background:var(--ink);color:#111;font-weight:500;margin-left:4px}
+.nav a.mail:hover{background:#fff}
+@media (max-width:620px){.nav a:not(.mail):nth-of-type(n+4){display:none}.nav{font-size:13px}.nav a{padding:8px 10px}}
+</style>
+<nav class="nav" aria-label="Pagina">
+  <a class="dot" href="#top" aria-label="Naar boven"></a>
+  <a href="#werk">Rebranding</a><a href="#sessies">Sessies</a><a href="#ai">AI</a><a href="#over">Over</a>
+  <a class="mail" href="mailto:jip@boostlab-agency.nl?subject=Portfolio">Contact</a>
+</nav>
 
 <main id="top">
 
-  <section class="hero" aria-label="Introductie">
-    <div class="hero__txt">
-      <p class="bio"><span class="label">Branding specialist, Tilburg</span>Ik ontwerp merken en zorg dat ze overal kloppen: in een brandbook, op een gevel, op een poster en op een website. Sinds 2022 doe ik dat als brand specialist bij Mondiaen, daarnaast voor klanten van mijn eigen studio.</p>
-      <h1><span>Jip</span><span>Sanders van Well</span></h1>
-    </div>
-    <div class="hero__img"><img src="/assets/img/portfolio-jip/jip-portret.webp" alt="Portret van Jip Sanders van Well" width="998" height="958" fetchpriority="high"></div>
-  </section>
+<style>
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;overflow:hidden;padding:110px var(--gut) 60px;isolation:isolate}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.hero::after{content:'';position:absolute;inset:auto 0 0;height:30%;background:linear-gradient(transparent,var(--bg));z-index:-1}
+.hero__in{text-align:center;max-width:1200px}
+.hero .kick{font-size:14px;color:#D9D6D0;margin-bottom:22px}
+.hero h1{font-weight:500;font-size:clamp(52px,10.4vw,176px);letter-spacing:-.06em;line-height:.88;text-shadow:0 10px 60px rgba(0,0,0,.35)}
+.hero h1 span{display:block}
+.hero p.sub{margin:28px auto 0;max-width:46ch;color:#CFCDC8;font-size:clamp(16px,1.3vw,19px)}
+.portrait{position:absolute;right:var(--gut);bottom:0;width:min(23vw,300px);z-index:-1;opacity:.95;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent);mask-image:linear-gradient(180deg,#000 70%,transparent)}
+.scrollhint{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font-size:12px;color:var(--grey);display:flex;flex-direction:column;align-items:center;gap:8px}
+.scrollhint i{width:1px;height:34px;background:linear-gradient(var(--grey),transparent);animation:drip 2s infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media (max-width:860px){.portrait{position:relative;right:auto;width:62vw;max-width:300px;margin:34px auto 0;opacity:1}.hero{place-items:end center}}
+</style>
+<section class="hero" aria-label="Introductie">
+  <canvas id="wave" aria-hidden="true"></canvas>
+  <div class="hero__in">
+    <p class="kick">Branding specialist en designer uit Tilburg</p>
+    <h1><span>Jip</span><span>Sanders van Well</span></h1>
+    <p class="sub">Ik begeleid rebrandings van eerste sessie tot gevel, vertaal merken naar campagnes en bouw websites en tools met AI.</p>
+    <img src="/assets/img/portfolio-jip/jip-portret.webp" alt="Portret van Jip Sanders van Well" width="998" height="958" class="portrait">
+  </div>
+  <span class="scrollhint" aria-hidden="true">Scroll<i></i></span>
+</section>
 
-  <section class="ov wrap" id="werk" aria-labelledby="werk-t">
-    <div class="sec-h"><h2 id="werk-t">Werk</h2><span class="label">8 projecten</span></div>
-    <nav aria-label="Projecten">
-      <a class="ix" href="#mondiaen"><span class="ix__img"><img src="/assets/img/portfolio-jip/mondiaen-locaties.jpg" alt="" loading="lazy"></span><span class="ix__t">Mondiaen</span><span class="ix__w">Merkimplementatie, signing, websites</span><span class="ix__y">2022 tot nu</span></a>
-      <a class="ix" href="#cocon"><span class="ix__img"><img src="/assets/img/portfolio-jip/cocon-cover.jpg" alt="" loading="lazy"></span><span class="ix__t">De Cocon</span><span class="ix__w">Identiteit, brandbook, belettering</span><span class="ix__y">2025</span></a>
-      <a class="ix" href="#vlashof"><span class="ix__img"><img src="/assets/img/portfolio-jip/vlashof-kaartjes.jpg" alt="" loading="lazy"></span><span class="ix__t">De Vlashof</span><span class="ix__w">Identiteit en brandbook</span><span class="ix__y">2025</span></a>
-      <a class="ix" href="#agnes"><span class="ix__img"><img src="/assets/img/portfolio-jip/agnes-logo.jpg" alt="" loading="lazy"></span><span class="ix__t">St. Agnes</span><span class="ix__w">Logo en figuren</span><span class="ix__y">2026</span></a>
-      <a class="ix" href="#sessies"><span class="ix__img"><img src="/assets/img/portfolio-jip/nojg-research.jpg" alt="" loading="lazy"></span><span class="ix__t">Merksessies</span><span class="ix__w">Workshops en strategie</span><span class="ix__y">2026</span></a>
-      <a class="ix" href="#ict"><span class="ix__img"><img src="/assets/img/intercartrading-koplamp.jpg" alt="" loading="lazy"></span><span class="ix__t">Inter Car Trading</span><span class="ix__w">Website</span><span class="ix__y">2026</span></a>
-      <a class="ix" href="#interlude"><span class="ix__img"><img src="/assets/img/case-interlude.jpg" alt="" loading="lazy"></span><span class="ix__t">INTERLUDE</span><span class="ix__w">Merk vanaf nul</span><span class="ix__y">2021 tot 2025</span></a>
-      <a class="ix" href="#clothes-minded"><span class="ix__img"><img src="/assets/img/portfolio-jip/clothes-minded-1.jpg" alt="" loading="lazy"></span><span class="ix__t">Clothes Minded</span><span class="ix__w">Game en AR</span><span class="ix__y">2023</span></a>
-    </nav>
-  </section>
+<style>
+.manifest{padding:clamp(90px,12vw,180px) 0}
+.manifest #mf{font-weight:500;font-size:clamp(26px,3.6vw,56px);line-height:1.12;letter-spacing:-.03em;max-width:22ch}
+.manifest .w{color:var(--dim);transition:color .25s}
+.manifest .w.lit{color:var(--ink)}
+.manifest .w.acc.lit{color:var(--acc)}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(56px,7vw,100px)}
+.pillar{padding:28px;min-height:240px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.pillar::before{content:'';position:absolute;width:260px;height:260px;right:-90px;top:-110px;border-radius:50%;background:radial-gradient(var(--acc),transparent 65%);opacity:.18;transition:opacity .4s}
+.pillar:hover::before{opacity:.38}
+.pillar h3{font-size:26px;letter-spacing:-.02em;margin-bottom:10px}
+.pillar p{color:var(--grey);font-size:15px}
+.pillar a{font-size:14px;color:var(--ink);margin-top:22px;display:inline-flex;gap:6px}
+.pillar a:hover{color:var(--acc)}
+@media (max-width:860px){.pillars{grid-template-columns:1fr}.pillar{min-height:0}}
+</style>
+<section class="manifest wrap" aria-label="Over mijn werk">
+  <p id="mf">Ik ontwerp merken die overal kloppen. Ik zit met teams aan tafel, maak keuzes zichtbaar en zorg dat een merk landt, in een brandbook, op een gevel en in een campagne. En wat ik nodig heb, <span class="acc-src">bouw ik zelf met AI.</span></p>
+  <div class="pillars">
+    <div class="pillar panel rv"><div><h3>Rebranding</h3><p>Van sessie met het team tot brandbook en belettering. Voor kindercampussen, scholen en een hele organisatie.</p></div><a href="#werk">Bekijk de trajecten &rarr;</a></div>
+    <div class="pillar panel rv"><div><h3>Merksessies</h3><p>Workshops waarin een team zelf ontdekt wie het is. De basis voor elke ontwerpkeuze daarna.</p></div><a href="#sessies">Bekijk de sessies &rarr;</a></div>
+    <div class="pillar panel rv"><div><h3>Bouwen met AI</h3><p>Websites, tools en automatiseringen die ik ontwerp en bouw met Claude. Van idee naar iets werkends in dagen.</p></div><a href="#ai">Bekijk wat ik bouw &rarr;</a></div>
+  </div>
+</section>
 
-  <section class="proj" id="mondiaen" aria-labelledby="mondiaen-t">
-    <div class="wrap proj__head">
-      <h2 id="mondiaen-t">Mondiaen</h2>
-      <dl class="meta">
-        <div><dt>Wat</dt><dd>Merkimplementatie, signing, websites</dd></div>
-        <div><dt>Rol</dt><dd>Brand specialist</dd></div>
-        <div><dt>Voor</dt><dd>Mondiaen</dd></div>
-        <div><dt>Jaar</dt><dd>2022 tot nu</dd></div>
-      </dl>
-      <div class="proj__txt">
-        <p>Mondiaen verzorgt onderwijs en kinderopvang voor kinderen van 0 tot 13 jaar in en rond Tilburg. Na de rebranding kwam het basislogo van een extern bureau. Mijn werk begint waar dat ophoudt: het merk laten landen op elke locatie.</p>
-        <p>Ik werkte het logo uit tot een familie van locatiemerken, schreef het brandbook, ontwierp de nieuwe websites en maakte de merkvideo. Ook ontwerp ik signing en gevelbelettering, onder meer voor Sportwereld Pellikaan, Sportwereld Drieburcht, Hazennest en Caecilia, en interne campagnes zoals het personeelsfeest en de Wintermarkt.</p>
+<style>
+.sec{padding-top:clamp(70px,9vw,140px)}
+.sec__h{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.sec__h p{color:var(--grey);max-width:48ch}
+@media (max-width:860px){.sec__h{grid-template-columns:1fr}}
+.case{padding:clamp(22px,3vw,44px);margin-bottom:20px}
+.case__head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 48px;margin-bottom:clamp(26px,3vw,40px)}
+.case__head .kick,.case__head h3{grid-column:1}
+.case__head .lead{grid-column:1;color:#CFCDC8;max-width:56ch}
+.case__head .meta{grid-column:2;grid-row:1/span 3;align-self:end;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;font-size:14px;border-top:1px solid var(--line);padding-top:16px}
+.meta dt{color:var(--grey);font-size:12px;margin-bottom:3px}
+.proc{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(18px,2.4vw,36px)}
+.steps{display:flex;flex-direction:column;gap:4px;position:relative}
+.steps button{display:flex;gap:14px;align-items:baseline;text-align:left;padding:12px 14px;border:0;background:none;border-radius:14px;cursor:pointer;color:var(--grey);transition:background .25s,color .25s}
+.steps button .n{font-size:12px;font-variant-numeric:tabular-nums}
+.steps button .nm{font-size:17px;font-weight:500;letter-spacing:-.01em}
+.steps button:hover{color:var(--ink)}
+.steps button[aria-selected=true]{background:rgba(255,91,20,.1);color:var(--ink)}
+.steps button[aria-selected=true] .n{color:var(--acc)}
+.stages{position:relative}
+.stage{animation:fadein .55s cubic-bezier(.2,.7,.2,1)}
+@keyframes fadein{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.stxt{color:#CFCDC8;max-width:62ch;margin-bottom:18px;min-height:3.1em}
+.pics{display:grid;gap:12px;align-items:start}
+.pics.n1{grid-template-columns:1fr}
+.pics.n2{grid-template-columns:1fr 1fr}
+.pics.n3{grid-template-columns:1.3fr 1fr}
+.pics.n3 figure:first-child{grid-row:span 2}
+.pics figure{border-radius:16px;overflow:hidden;background:#1d1d20}
+.pics img{width:100%}
+.pics figcaption{font-size:12px;color:var(--grey);padding:8px 12px 10px}
+.pics.n1 img{max-height:62vh;object-fit:contain;margin:auto}
+@media (max-width:960px){.case__head{grid-template-columns:1fr}.case__head .meta{grid-column:1;grid-row:auto}.proc{grid-template-columns:1fr}.steps{flex-direction:row;overflow-x:auto;scrollbar-width:none;gap:6px;margin:0 -4px;padding:0 4px}.steps::-webkit-scrollbar{display:none}.steps button{flex:none;padding:10px 14px}.steps button .nm{font-size:15px;white-space:nowrap}.pics.n2,.pics.n3{grid-template-columns:1fr}.pics.n3 figure:first-child{grid-row:auto}}
+.more{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,3vw,40px);padding:clamp(22px,3vw,40px);align-items:center}
+.more .imgs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.more .imgs img{border-radius:14px}
+.more p{color:#CFCDC8;margin-top:12px;max-width:52ch}
+@media (max-width:860px){.more{grid-template-columns:1fr}}
+</style>
+<section class="sec wrap" id="werk" aria-labelledby="werk-h">
+  <div class="sec__h"><div><p class="kick"><b>01</b> Rebranding</p><h2 id="werk-h">Van eerste sessie tot op de gevel.</h2></div><p>Een rebranding is meer dan een logo. Hieronder zie je per traject de stappen: klik door om te zien hoe een merk ontstaat en hoe het daarna in gebruik komt.</p></div>
+  
+    <article class="case panel rv" id="mondiaen">
+      <header class="case__head">
+        <p class="kick">Rebranding, implementatie</p>
+        <h3>Mondiaen</h3>
+        <p class="lead">Mondiaen verzorgt onderwijs en kinderopvang voor kinderen van 0 tot 13 jaar in en rond Tilburg. Het nieuwe merk is ontwikkeld met bureau Megawatt. Ik vertaalde het naar alles wat daarna kwam: van briefpapier tot gevel, voor alle opvanglocaties en 22 basisscholen.</p>
+        <dl class="meta"><div><dt>Rol</dt><dd>Brand specialist</dd></div><div><dt>Samen met</dt><dd>Megawatt (merkstrategie en logo)</dd></div><div><dt>Jaar</dt><dd>2022 tot nu</dd></div></dl>
+      </header>
+      <div class="proc">
+        <div class="steps" role="tablist" aria-label="Stappen Mondiaen"><button type="button" role="tab" id="mondiaen-t0" aria-controls="mondiaen-p0" aria-selected="true" tabindex="0"><span class="n">01</span><span class="nm">Merkbibliotheek</span></button><button type="button" role="tab" id="mondiaen-t1" aria-controls="mondiaen-p1" aria-selected="false" tabindex="-1"><span class="n">02</span><span class="nm">Brandbook</span></button><button type="button" role="tab" id="mondiaen-t2" aria-controls="mondiaen-p2" aria-selected="false" tabindex="-1"><span class="n">03</span><span class="nm">Locatiemerken</span></button><button type="button" role="tab" id="mondiaen-t3" aria-controls="mondiaen-p3" aria-selected="false" tabindex="-1"><span class="n">04</span><span class="nm">22 schoollogo&#x27;s</span></button><button type="button" role="tab" id="mondiaen-t4" aria-controls="mondiaen-p4" aria-selected="false" tabindex="-1"><span class="n">05</span><span class="nm">Uitingen</span></button><button type="button" role="tab" id="mondiaen-t5" aria-controls="mondiaen-p5" aria-selected="false" tabindex="-1"><span class="n">06</span><span class="nm">Online</span></button><button type="button" role="tab" id="mondiaen-t6" aria-controls="mondiaen-p6" aria-selected="false" tabindex="-1"><span class="n">07</span><span class="nm">Review</span></button></div>
+        <div class="stages"><div class="stage on" role="tabpanel" id="mondiaen-p0" aria-labelledby="mondiaen-t0"><p class="stxt">Logo&#x27;s, kleur en typografie omgezet in sjablonen die collega&#x27;s zelf kunnen gebruiken: briefpapier, facturen en een PowerPoint template.</p><div class="pics n2"><figure><img src="/assets/img/pj2/mon-13.jpg" alt="Mondiaen, powerpoint template" width="1600" height="727" loading="lazy"><figcaption>PowerPoint template</figcaption></figure><figure><img src="/assets/img/pj2/mon-12.jpg" alt="Mondiaen, briefpapier en factuur" width="1600" height="710" loading="lazy"><figcaption>Briefpapier en factuur</figcaption></figure></div></div><div class="stage" role="tabpanel" id="mondiaen-p1" aria-labelledby="mondiaen-t1" hidden><p class="stxt">Een intern brandbook met heldere regels voor logo, kleur, typografie en beeld, zodat het merk ook klopt als ik er niet bij ben.</p><div class="pics n1"><figure><img src="/assets/img/pj2/mon-14.jpg" alt="Mondiaen, pagina&#x27;s uit het brandbook" width="1600" height="733" loading="lazy"><figcaption>Pagina&#x27;s uit het brandbook</figcaption></figure></div></div><div class="stage" role="tabpanel" id="mondiaen-p2" aria-labelledby="mondiaen-t2" hidden><p class="stxt">Het basislogo uitgewerkt tot een familie: Sportwereld, Peuterwereld, Groene wereld en Kindercampus, elk met een eigen kleur binnen hetzelfde systeem.</p><div class="pics n1"><figure><img src="/assets/img/portfolio-jip/mondiaen-locaties.jpg" alt="Mondiaen, locatiemerken" width="1600" height="1131" loading="lazy"><figcaption>Locatiemerken</figcaption></figure></div></div><div class="stage" role="tabpanel" id="mondiaen-p3" aria-labelledby="mondiaen-t3" hidden><p class="stxt">Elke basisschool houdt een eigen logo, met Mondiaen er vast naast in een verhouding van 65 tot 35. Ik schreef het handboek en de planning voor de invoering op alle scholen.</p><div class="pics n1"><figure><img src="/assets/img/pj2/mon-39.jpg" alt="Mondiaen, schoollogo&#x27;s samen met mondiaen" width="1600" height="705" loading="lazy"><figcaption>Schoollogo&#x27;s samen met Mondiaen</figcaption></figure></div></div><div class="stage" role="tabpanel" id="mondiaen-p4" aria-labelledby="mondiaen-t4" hidden><p class="stxt">Certificaten, flyers, welkomstkaarten, tijdlijnen, posters en vacatures. Alles in de nieuwe stijl, en herkenbaar als één organisatie.</p><div class="pics n2"><figure><img src="/assets/img/pj2/mon-38.jpg" alt="Mondiaen, posters" width="1600" height="826" loading="lazy"><figcaption>Posters</figcaption></figure><figure><img src="/assets/img/pj2/mon-31.jpg" alt="Mondiaen, save the date en uitnodiging" width="1600" height="824" loading="lazy"><figcaption>Save the date en uitnodiging</figcaption></figure></div></div><div class="stage" role="tabpanel" id="mondiaen-p5" aria-labelledby="mondiaen-t5" hidden><p class="stxt">Nieuwe websites voor de organisatie en de locaties, en een vaste lijn voor Instagram, Facebook, LinkedIn en YouTube.</p><div class="pics n2"><figure><img src="/assets/img/portfolio-jip/mondiaen-websites.jpg" alt="Mondiaen, de nieuwe websites" width="1600" height="891" loading="lazy"><figcaption>De nieuwe websites</figcaption></figure><figure><img src="/assets/img/pj2/mon-22.jpg" alt="Mondiaen, social media" width="1600" height="686" loading="lazy"><figcaption>Social media</figcaption></figure></div></div><div class="stage" role="tabpanel" id="mondiaen-p6" aria-labelledby="mondiaen-t6" hidden><p class="stxt">Na een half jaar toetsten we samen met Megawatt alle middelen aan de merkgids en het brandbook. Wat niet klopte, stuurden we bij.</p><div class="pics n1"><figure><img src="/assets/img/pj2/mon-36.jpg" alt="Mondiaen, uitingen voor locaties en intern" width="1600" height="761" loading="lazy"><figcaption>Uitingen voor locaties en intern</figcaption></figure></div></div></div>
       </div>
-    </div>
-    <div class="strip" tabindex="0" aria-label="Beelden Mondiaen">
-        <figure><img src="/assets/img/portfolio-jip/mondiaen-locaties.jpg" alt="Mondiaen, locatiemerken binnen één familie" width="1600" height="1131" loading="lazy"><figcaption>Locatiemerken binnen één familie</figcaption></figure>
-        <figure><img src="/assets/img/portfolio-jip/mondiaen-websites.jpg" alt="Mondiaen, de nieuwe websites" width="1600" height="891" loading="lazy"><figcaption>De nieuwe websites</figcaption></figure>
-        <figure><img src="/assets/img/portfolio-jip/mondiaen-video.jpg" alt="Mondiaen, merkvideo" width="1600" height="960" loading="lazy"><figcaption>Merkvideo</figcaption></figure>
-        <figure><img src="/assets/img/portfolio-jip/mondiaen-brandbook.jpg" alt="Mondiaen, brandbook voor collega&#x27;s" width="780" height="555" loading="lazy"><figcaption>Brandbook voor collega&#x27;s</figcaption></figure>
-    </div>
-    <div class="wrap strip__nav"><span class="count">4 beelden</span><span><button type="button" class="prev" aria-label="Vorige beeld">&larr;</button><button type="button" class="next" aria-label="Volgende beeld">&rarr;</button></span></div>
-  </section>
-
-  <section class="proj" id="cocon" aria-labelledby="cocon-t">
-    <div class="wrap proj__head">
-      <h2 id="cocon-t">De Cocon</h2>
-      <dl class="meta">
-        <div><dt>Wat</dt><dd>Identiteit, brandbook, belettering</dd></div>
-        <div><dt>Rol</dt><dd>Trajectleider, ontwerp</dd></div>
-        <div><dt>Voor</dt><dd>Kindercampus De Cocon, Mondiaen</dd></div>
-        <div><dt>Jaar</dt><dd>2025</dd></div>
-      </dl>
-      <div class="proj__txt">
-        <p>Kindercampus De Cocon brengt opvang en onderwijs samen onder één dak. Het merk vertelt over groei: van cocon naar vlinder, van spelen naar samenkomen. Dat verhaal zit in het beeldmerk, in het kleurenpalet en in de getekende elementen die je overal in het gebouw tegenkomt.</p>
-        <p>Ik begeleidde het traject van eerste sessie met het team tot brandbook, belettering en social media.</p>
+    </article>
+    <article class="case panel rv" id="cocon">
+      <header class="case__head">
+        <p class="kick">Rebranding, kindercampus</p>
+        <h3>De Cocon</h3>
+        <p class="lead">Kindercampus De Cocon brengt opvang en onderwijs samen onder één dak. Samen met het team zochten we naar een merk dat groei vertelt: van cocon naar vlinder.</p>
+        <dl class="meta"><div><dt>Rol</dt><dd>Trajectleider en ontwerper</dd></div><div><dt>Samen met</dt><dd>Team van opvang en onderwijs</dd></div><div><dt>Jaar</dt><dd>2025</dd></div></dl>
+      </header>
+      <div class="proc">
+        <div class="steps" role="tablist" aria-label="Stappen De Cocon"><button type="button" role="tab" id="cocon-t0" aria-controls="cocon-p0" aria-selected="true" tabindex="0"><span class="n">01</span><span class="nm">Visie</span></button><button type="button" role="tab" id="cocon-t1" aria-controls="cocon-p1" aria-selected="false" tabindex="-1"><span class="n">02</span><span class="nm">Zes richtingen</span></button><button type="button" role="tab" id="cocon-t2" aria-controls="cocon-p2" aria-selected="false" tabindex="-1"><span class="n">03</span><span class="nm">Keuze</span></button><button type="button" role="tab" id="cocon-t3" aria-controls="cocon-p3" aria-selected="false" tabindex="-1"><span class="n">04</span><span class="nm">Uitwerking</span></button><button type="button" role="tab" id="cocon-t4" aria-controls="cocon-p4" aria-selected="false" tabindex="-1"><span class="n">05</span><span class="nm">Brandbook</span></button><button type="button" role="tab" id="cocon-t5" aria-controls="cocon-p5" aria-selected="false" tabindex="-1"><span class="n">06</span><span class="nm">Toepassing</span></button></div>
+        <div class="stages"><div class="stage on" role="tabpanel" id="cocon-p0" aria-labelledby="cocon-t0"><p class="stxt">We begonnen niet bij een logo maar bij de visie van de campus: wat wil je voor het kind, de ouder en de professional. Dat werd de basis voor alle keuzes.</p><div class="pics n1"><figure><img src="/assets/img/pj2/cocon-visie.jpg" alt="De Cocon, visie van de cocon" width="945" height="945" loading="lazy"><figcaption>Visie van De Cocon</figcaption></figure></div></div><div class="stage" role="tabpanel" id="cocon-p1" aria-labelledby="cocon-t1" hidden><p class="stxt">Op basis van een vragenlijst en inspiratie werkte ik zes stijlrichtingen uit, van spelen met letters tot een icoontje voor alles, elk getoond in logo en social.</p><div class="pics n2"><figure><img src="/assets/img/pj2/c1-38.jpg" alt="De Cocon, overzicht van zes richtingen" width="1600" height="1132" loading="lazy"><figcaption>Overzicht van zes richtingen</figcaption></figure><figure><img src="/assets/img/pj2/c1-9.jpg" alt="De Cocon, richting spelen met letters" width="1600" height="1132" loading="lazy"><figcaption>Richting spelen met letters</figcaption></figure></div></div><div class="stage" role="tabpanel" id="cocon-p2" aria-labelledby="cocon-t2" hidden><p class="stxt">In de tweede presentatie kozen we samen twee richtingen en toetsten ze aan vaste criteria: speels, passend bij Mondiaen, duidelijk voor kinderen en ouders, en leesbaar.</p><div class="pics n2"><figure><img src="/assets/img/pj2/c2-3.jpg" alt="De Cocon, gekozen richtingen" width="1600" height="1132" loading="lazy"><figcaption>Gekozen richtingen</figcaption></figure><figure><img src="/assets/img/pj2/c2-5.jpg" alt="De Cocon, criteria" width="1600" height="1132" loading="lazy"><figcaption>Criteria</figcaption></figure></div></div><div class="stage" role="tabpanel" id="cocon-p3" aria-labelledby="cocon-t3" hidden><p class="stxt">De vlinder werd het beeldmerk, met getekende lijnen en vormen als tweede laag. Het logo werkt los en naast Mondiaen.</p><div class="pics n2"><figure><img src="/assets/img/pj2/c2-14.jpg" alt="De Cocon, logo in kleurvarianten" width="1600" height="1132" loading="lazy"><figcaption>Logo in kleurvarianten</figcaption></figure><figure><img src="/assets/img/pj2/c2-19.jpg" alt="De Cocon, grafische lijnen" width="1600" height="1132" loading="lazy"><figcaption>Grafische lijnen</figcaption></figure></div></div><div class="stage" role="tabpanel" id="cocon-p4" aria-labelledby="cocon-t4" hidden><p class="stxt">Alles vastgelegd in een brandbook: beeldmerk, kleur, typografie en de getekende elementen.</p><div class="pics n3"><figure><img src="/assets/img/portfolio-jip/cocon-cover.jpg" alt="De Cocon, brandbook omslag" width="1287" height="910" loading="lazy"><figcaption>Brandbook omslag</figcaption></figure><figure><img src="/assets/img/portfolio-jip/cocon-elementen.jpg" alt="De Cocon, grafische elementen" width="1287" height="910" loading="lazy"><figcaption>Grafische elementen</figcaption></figure><figure><img src="/assets/img/portfolio-jip/cocon-kleur.jpg" alt="De Cocon, kleur" width="1287" height="910" loading="lazy"><figcaption>Kleur</figcaption></figure></div></div><div class="stage" role="tabpanel" id="cocon-p5" aria-labelledby="cocon-t5" hidden><p class="stxt">Daarna het merk in gebruik: social media, banners en een voorstel voor belettering van ramen, gevel en entree.</p><div class="pics n3"><figure><img src="/assets/img/pj2/c2-21.jpg" alt="De Cocon, banner" width="1600" height="1132" loading="lazy"><figcaption>Banner</figcaption></figure><figure><img src="/assets/img/portfolio-jip/cocon-social.jpg" alt="De Cocon, social media" width="1600" height="1067" loading="lazy"><figcaption>Social media</figcaption></figure><figure><img src="/assets/img/pj2/c2-15.jpg" alt="De Cocon, facebook" width="1600" height="1132" loading="lazy"><figcaption>Facebook</figcaption></figure></div></div></div>
       </div>
-    </div>
-    <div class="strip" tabindex="0" aria-label="Beelden De Cocon">
-        <figure><img src="/assets/img/portfolio-jip/cocon-cover.jpg" alt="De Cocon, brandbook, omslag" width="1287" height="910" loading="lazy"><figcaption>Brandbook, omslag</figcaption></figure>
-        <figure><img src="/assets/img/portfolio-jip/cocon-elementen.jpg" alt="De Cocon, grafische elementen" width="1287" height="910" loading="lazy"><figcaption>Grafische elementen</figcaption></figure>
-        <figure><img src="/assets/img/portfolio-jip/cocon-kleur.jpg" alt="De Cocon, kleur" width="1287" height="910" loading="lazy"><figcaption>Kleur</figcaption></figure>
-        <figure><img src="/assets/img/portfolio-jip/cocon-social.jpg" alt="De Cocon, social media" width="1600" height="1067" loading="lazy"><figcaption>Social media</figcaption></figure>
-    </div>
-    <div class="wrap strip__nav"><span class="count">4 beelden</span><span><button type="button" class="prev" aria-label="Vorige beeld">&larr;</button><button type="button" class="next" aria-label="Volgende beeld">&rarr;</button></span></div>
-  </section>
-
-  <section class="proj" id="vlashof" aria-labelledby="vlashof-t">
-    <div class="wrap proj__head">
-      <h2 id="vlashof-t">De Vlashof</h2>
-      <dl class="meta">
-        <div><dt>Wat</dt><dd>Identiteit en brandbook</dd></div>
-        <div><dt>Rol</dt><dd>Ontwerp, brandbook</dd></div>
-        <div><dt>Voor</dt><dd>Kindercampus De Vlashof, Mondiaen</dd></div>
-        <div><dt>Jaar</dt><dd>2025</dd></div>
-      </dl>
-      <div class="proj__txt">
-        <p>Voor Kindercampus De Vlashof bleef het merk dicht bij Mondiaen: dezelfde letter, een eigen beeldmerk dat oploopt als een groeilijn en een palet van violet en diepblauw. Het brandbook legt vast hoe dat werkt op social media, in documenten en op visitekaartjes. Gemaakt samen met Stormlabel.</p>
+    </article>
+    <article class="case panel rv" id="agnes">
+      <header class="case__head">
+        <p class="kick">Rebranding, basisschool</p>
+        <h3>St. Agnes</h3>
+        <p class="lead">Basisschool St. Agnes had een warme, herkenbare uitstraling, maar het logo was technisch verouderd. De vraag: vernieuwen zonder te verliezen wat ouders en kinderen kennen.</p>
+        <dl class="meta"><div><dt>Rol</dt><dd>Ontwerper</dd></div><div><dt>Samen met</dt><dd>Stormlabel</dd></div><div><dt>Jaar</dt><dd>2026</dd></div></dl>
+      </header>
+      <div class="proc">
+        <div class="steps" role="tablist" aria-label="Stappen St. Agnes"><button type="button" role="tab" id="agnes-t0" aria-controls="agnes-p0" aria-selected="true" tabindex="0"><span class="n">01</span><span class="nm">Analyse</span></button><button type="button" role="tab" id="agnes-t1" aria-controls="agnes-p1" aria-selected="false" tabindex="-1"><span class="n">02</span><span class="nm">Oud en nieuw</span></button><button type="button" role="tab" id="agnes-t2" aria-controls="agnes-p2" aria-selected="false" tabindex="-1"><span class="n">03</span><span class="nm">Mascottes</span></button><button type="button" role="tab" id="agnes-t3" aria-controls="agnes-p3" aria-selected="false" tabindex="-1"><span class="n">04</span><span class="nm">Nieuwe richting</span></button><button type="button" role="tab" id="agnes-t4" aria-controls="agnes-p4" aria-selected="false" tabindex="-1"><span class="n">05</span><span class="nm">Toepassing</span></button></div>
+        <div class="stages"><div class="stage on" role="tabpanel" id="agnes-p0" aria-labelledby="agnes-t0"><p class="stxt">Eerst kijken wat goed werkt aan de huidige branding en waarom vernieuwing nodig is. Die kwaliteiten bleven de basis.</p><div class="pics n1"><figure><img src="/assets/img/pj2/ag3.jpg" alt="St. Agnes, wat werkt goed" width="1600" height="1132" loading="lazy"><figcaption>Wat werkt goed</figcaption></figure></div></div><div class="stage" role="tabpanel" id="agnes-p1" aria-labelledby="agnes-t1" hidden><p class="stxt">Het bestaande logo gemoderniseerd: strakker, beter leesbaar en klaar voor digitaal gebruik, maar direct herkenbaar.</p><div class="pics n1"><figure><img src="/assets/img/pj2/ag6.jpg" alt="St. Agnes, oud en nieuw" width="1600" height="1132" loading="lazy"><figcaption>Oud en nieuw</figcaption></figure></div></div><div class="stage" role="tabpanel" id="agnes-p2" aria-labelledby="agnes-t2" hidden><p class="stxt">De poppetjes zijn het hart van de school. Ik tekende ze opnieuw als familie die overal terug kan komen.</p><div class="pics n1"><figure><img src="/assets/img/pj2/ag8.jpg" alt="St. Agnes, mascottes" width="1600" height="1132" loading="lazy"><figcaption>Mascottes</figcaption></figure></div></div><div class="stage" role="tabpanel" id="agnes-p3" aria-labelledby="agnes-t3" hidden><p class="stxt">Als optie ter inspiratie een volledig nieuwe logorichting, met eigen kleur, letter en beeldmerk.</p><div class="pics n2"><figure><img src="/assets/img/pj2/ag10.jpg" alt="St. Agnes, nieuwe logorichting" width="1600" height="1132" loading="lazy"><figcaption>Nieuwe logorichting</figcaption></figure><figure><img src="/assets/img/pj2/ag11.jpg" alt="St. Agnes, kleur en letter" width="1600" height="1132" loading="lazy"><figcaption>Kleur en letter</figcaption></figure></div></div><div class="stage" role="tabpanel" id="agnes-p4" aria-labelledby="agnes-t4" hidden><p class="stxt">Hoe het merk werkt in de praktijk: social media, campagnebeelden en merchandise.</p><div class="pics n2"><figure><img src="/assets/img/pj2/ag12.jpg" alt="St. Agnes, toepassingen" width="1600" height="1132" loading="lazy"><figcaption>Toepassingen</figcaption></figure><figure><img src="/assets/img/pj2/ag13.jpg" alt="St. Agnes, campagnebeeld" width="1600" height="1132" loading="lazy"><figcaption>Campagnebeeld</figcaption></figure></div></div></div>
       </div>
-    </div>
-    <div class="strip" tabindex="0" aria-label="Beelden De Vlashof">
-        <figure><img src="/assets/img/portfolio-jip/vlashof-kaartjes.jpg" alt="De Vlashof, visitekaartjes" width="1600" height="1280" loading="lazy"><figcaption>Visitekaartjes</figcaption></figure>
-        <figure><img src="/assets/img/portfolio-jip/vlashof-logo.jpg" alt="De Vlashof, logo" width="1287" height="910" loading="lazy"><figcaption>Logo</figcaption></figure>
-        <figure><img src="/assets/img/portfolio-jip/vlashof-beeldmerk.jpg" alt="De Vlashof, beeldmerk als groeilijn" width="1287" height="910" loading="lazy"><figcaption>Beeldmerk als groeilijn</figcaption></figure>
-    </div>
-    <div class="wrap strip__nav"><span class="count">3 beelden</span><span><button type="button" class="prev" aria-label="Vorige beeld">&larr;</button><button type="button" class="next" aria-label="Volgende beeld">&rarr;</button></span></div>
-  </section>
+    </article>
+  <article class="more panel rv" id="vlashof">
+    <div><p class="kick">Rebranding, kindercampus</p><h3>De Vlashof</h3><p>Een eigen merk binnen de Mondiaen familie: een beeldmerk dat oploopt als een groeilijn, een palet van violet en diepblauw en een brandbook voor social, documenten en visitekaartjes. Gemaakt samen met Stormlabel.</p></div>
+    <div class="imgs"><img src="/assets/img/portfolio-jip/vlashof-kaartjes.jpg" alt="De Vlashof visitekaartjes" width="1600" height="1280" loading="lazy"><img src="/assets/img/portfolio-jip/vlashof-beeldmerk.jpg" alt="De Vlashof beeldmerk als groeilijn" width="1287" height="910" loading="lazy"></div>
+  </article>
+</section>
 
-  <section class="proj" id="agnes" aria-labelledby="agnes-t">
-    <div class="wrap proj__head">
-      <h2 id="agnes-t">St. Agnes</h2>
-      <dl class="meta">
-        <div><dt>Wat</dt><dd>Logo en figuren</dd></div>
-        <div><dt>Rol</dt><dd>Ontwerp</dd></div>
-        <div><dt>Voor</dt><dd>Basisschool St. Agnes, Mondiaen</dd></div>
-        <div><dt>Jaar</dt><dd>2026</dd></div>
-      </dl>
-      <div class="proj__txt">
-        <p>Een nieuw logo voor basisschool St. Agnes, met een eigen figuurtje dat kinderen herkennen. Het staat naast Mondiaen zonder erin op te gaan.</p>
-      </div>
-    </div>
-    <div class="strip" tabindex="0" aria-label="Beelden St. Agnes">
-        <figure><img src="/assets/img/portfolio-jip/agnes-logo.jpg" alt="St. Agnes, logo naast mondiaen" width="1600" height="581" loading="lazy"><figcaption>Logo naast Mondiaen</figcaption></figure>
-        <figure><img src="/assets/img/portfolio-jip/agnes-figuren.jpg" alt="St. Agnes, figuren" width="910" height="1287" loading="lazy"><figcaption>Figuren</figcaption></figure>
-    </div>
-    <div class="wrap strip__nav"><span class="count">2 beelden</span><span><button type="button" class="prev" aria-label="Vorige beeld">&larr;</button><button type="button" class="next" aria-label="Volgende beeld">&rarr;</button></span></div>
-  </section>
+<style>
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:16px;counter-reset:f}
+.flow li{list-style:none;padding:22px;border-radius:20px;background:var(--panel);border:1px solid var(--line);position:relative}
+.flow li::before{counter-increment:f;content:counter(f,decimal-leading-zero);display:block;font-size:12px;color:var(--acc);margin-bottom:26px}
+.flow b{display:block;font-weight:500;font-size:19px;letter-spacing:-.01em;margin-bottom:6px}
+.flow span{color:var(--grey);font-size:14px}
+.decks{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.deck{padding:clamp(18px,2.4vw,30px)}
+.deck h3{font-size:clamp(26px,2.6vw,38px);margin-bottom:6px}
+.deck p{color:var(--grey);font-size:15px;margin-bottom:18px;max-width:52ch}
+.reel{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.reel::-webkit-scrollbar{display:none}
+.reel img{flex:none;width:78%;border-radius:14px;scroll-snap-align:start}
+@media (max-width:860px){.flow{grid-template-columns:1fr 1fr}.decks{grid-template-columns:1fr}}
+</style>
+<section class="sec wrap" id="sessies" aria-labelledby="ses-h">
+  <div class="sec__h"><div><p class="kick"><b>02</b> Merksessies</p><h2 id="ses-h">Eerst begrijpen. Dan ontwerpen.</h2></div><p>Samen met Job van Stormlabel geef ik merksessies. Geen ontwerpen op tafel, wel een groot vel papier en de juiste vragen. Zo vindt een team zelf zijn verhaal, en staat iedereen achter de keuzes die volgen.</p></div>
+  <ol class="flow rv">
+    <li><b>Wie zijn jullie?</b><span>Waar staat de organisatie voor en wat maakt haar anders.</span></li>
+    <li><b>Waar zijn jullie trots op?</b><span>Wat mag nooit verloren gaan, ook na een nieuw merk.</span></li>
+    <li><b>Over drie jaar</b><span>Stel dat alles lukt: hoe ziet het eruit en wat is ervoor nodig.</span></li>
+    <li><b>Merkkompas</b><span>De antwoorden vertaald naar een kompas voor elke ontwerpkeuze.</span></li>
+  </ol>
+  <div class="decks">
+    <div class="deck panel rv"><p class="kick">Nederlandse Organisatie voor Jacht en Grondbeheer</p><h3>NOJG</h3><p>Een sessie over de toekomst van de vereniging, voorbereid met deskresearch naar leden, online bereik en de website.</p>
+      <div class="reel" tabindex="0" aria-label="Slides NOJG"><img src="/assets/img/pj2/nj1.jpg" alt="NOJG sessie, titelslide" width="1600" height="1132" loading="lazy"><img src="/assets/img/pj2/nj3.jpg" alt="NOJG, waarom we hier zijn" width="1600" height="1132" loading="lazy"><img src="/assets/img/portfolio-jip/nojg-research.jpg" alt="NOJG, deskresearch" width="1287" height="910" loading="lazy"><img src="/assets/img/pj2/nj5.jpg" alt="NOJG, wie zijn jullie" width="1600" height="1132" loading="lazy"><img src="/assets/img/pj2/nj10.jpg" alt="NOJG, van vragen naar inzicht" width="1600" height="1132" loading="lazy"></div></div>
+    <div class="deck panel rv"><p class="kick">Basisschool</p><h3>Stelaertshoeve</h3><p>De kickoff van een rebranding. Vandaag geen kleur, geen logo en geen smaak, wel identiteit, cultuur en verhalen.</p>
+      <div class="reel" tabindex="0" aria-label="Slides Stelaertshoeve"><img src="/assets/img/pj2/st1.jpg" alt="Stelaertshoeve kickoff, titelslide" width="1600" height="1132" loading="lazy"><img src="/assets/img/pj2/st3.jpg" alt="Stelaertshoeve, het traject" width="1600" height="1132" loading="lazy"><img src="/assets/img/pj2/st5.jpg" alt="Stelaertshoeve, waar zijn jullie trots op" width="1600" height="1132" loading="lazy"><img src="/assets/img/pj2/st8.jpg" alt="Stelaertshoeve, wie zijn jullie" width="1600" height="1132" loading="lazy"><img src="/assets/img/pj2/st9.jpg" alt="Stelaertshoeve, wat mag nooit verloren gaan" width="1600" height="1132" loading="lazy"></div></div>
+  </div>
+</section>
 
-  <section class="proj" id="sessies" aria-labelledby="sessies-t">
-    <div class="wrap proj__head">
-      <h2 id="sessies-t">Merksessies</h2>
-      <dl class="meta">
-        <div><dt>Wat</dt><dd>Workshops en strategie</dd></div>
-        <div><dt>Rol</dt><dd>Facilitator, strategie</dd></div>
-        <div><dt>Voor</dt><dd>NOJG en Stelaertshoeve, met Stormlabel</dd></div>
-        <div><dt>Jaar</dt><dd>2026</dd></div>
-      </dl>
-      <div class="proj__txt">
-        <p>Voordat er iets ontworpen wordt, zitten we met het team aan tafel. Samen met Job van Stormlabel geef ik merksessies: een groot vel papier en vragen als waar staan jullie over vijf jaar, en als jullie merk een mens was, wie is het dan. Wat daaruit komt, werken we uit tot een merkkompas.</p>
-        <p>Voor de Nederlandse Organisatie voor Jacht en Grondbeheer deden we vooraf deskresearch naar markt en online bereik. Voor basisschool Stelaertshoeve werd de sessie het startpunt van een rebranding.</p>
-      </div>
-    </div>
-    <div class="strip" tabindex="0" aria-label="Beelden Merksessies">
-        <figure><img src="/assets/img/portfolio-jip/nojg-research.jpg" alt="Merksessies, nojg, deskresearch" width="1287" height="910" loading="lazy"><figcaption>NOJG, deskresearch</figcaption></figure>
-        <figure><img src="/assets/img/portfolio-jip/nojg-cover.jpg" alt="Merksessies, nojg, presentatie" width="1287" height="910" loading="lazy"><figcaption>NOJG, presentatie</figcaption></figure>
-        <figure><img src="/assets/img/portfolio-jip/stel-wie.jpg" alt="Merksessies, stelaertshoeve, kickoff" width="1287" height="910" loading="lazy"><figcaption>Stelaertshoeve, kickoff</figcaption></figure>
-    </div>
-    <div class="wrap strip__nav"><span class="count">3 beelden</span><span><button type="button" class="prev" aria-label="Vorige beeld">&larr;</button><button type="button" class="next" aria-label="Volgende beeld">&rarr;</button></span></div>
-  </section>
+<style>
+.ai{position:relative;overflow-x:clip}
+.aihead{position:relative;text-align:center;padding:clamp(60px,9vw,140px) 0 clamp(40px,6vw,90px)}
+.aihead h2{font-size:clamp(46px,8.4vw,150px);position:relative;z-index:2}
+.aihead p{color:#CFCDC8;max-width:52ch;margin:22px auto 0;position:relative;z-index:2}
+.float{position:absolute;z-index:1;width:clamp(150px,18vw,260px);border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 60px -20px rgba(0,0,0,.7);background:var(--panel);will-change:transform}
+.float img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.float span{display:block;font-size:12px;padding:8px 12px;color:#CFCDC8}
+.float.c1{left:2%;top:8%;rotate:-6deg}
+.float.c2{right:3%;top:4%;rotate:5deg}
+.float.c3{right:9%;bottom:-4%;rotate:-3deg}
+@media (max-width:860px){.float{display:none}}
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.b{padding:clamp(20px,2.4vw,30px);display:flex;flex-direction:column;gap:16px;overflow:hidden;position:relative}
+.b h3{font-size:clamp(24px,2.4vw,34px)}
+.b p{color:var(--grey);font-size:15px;max-width:58ch}
+.b .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.b .tags span{font-size:12px;padding:5px 10px;border-radius:100px;border:1px solid var(--line);color:#CFCDC8}
+.b img{border-radius:14px}
+.b.ict{grid-column:span 4}
+.b.site{grid-column:span 2}
+.b.bot,.b.skills,.b.me{grid-column:span 2}
+.ict .duo{display:grid;grid-template-columns:1.6fr 1fr;gap:10px}
+.ict .duo img{height:100%;object-fit:cover}
+.flowchart{display:flex;flex-direction:column;gap:8px;font-size:13px}
+.flowchart div{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.flowchart div i{width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 12px var(--acc);flex:none;animation:pulse 2.4s infinite}
+.flowchart div:nth-child(2) i{animation-delay:.6s}.flowchart div:nth-child(3) i{animation-delay:1.2s}.flowchart div:nth-child(4) i{animation-delay:1.8s}
+@keyframes pulse{0%,100%{opacity:.25}20%{opacity:1}}
+.skl{display:flex;flex-direction:column;gap:10px}
+.skl div{padding:14px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.skl b{display:block;font-weight:500;font-size:15px}
+.skl span{color:var(--grey);font-size:13px}
+@media (max-width:960px){.bento{grid-template-columns:1fr}.b.ict,.b.site,.b.bot,.b.skills,.b.me{grid-column:auto}}
+</style>
+<section class="sec wrap ai" id="ai" aria-labelledby="ai-h">
+  <p class="kick" style="text-align:center"><b>03</b> Bouwen met AI</p>
+  <div class="aihead">
+    <figure class="float c1" data-depth="0.12"><img src="/assets/img/pj2/bl-check.jpg" alt="Boost Check" width="1440" height="900" loading="lazy"><span>Boost Check</span></figure><figure class="float c2" data-depth="0.2"><img src="/assets/img/intercartrading-koplamp.jpg" alt="Inter Car Trading" width="1400" height="933" loading="lazy"><span>Inter Car Trading</span></figure><figure class="float c3" data-depth="0.08"><img src="/assets/img/pj2/bl-home.jpg" alt="boostlab-agency.nl" width="1440" height="900" loading="lazy"><span>boostlab-agency.nl</span></figure>
+    <h2 id="ai-h">Ik ontwerp het.<br>En ik bouw het.</h2>
+    <p>Ik werk dagelijks met Claude. Niet alleen om sneller te werken, maar om dingen te maken die ik vroeger aan een developer moest vragen: websites, interactieve tools en automatiseringen die mijn werk overnemen.</p>
+  </div>
+  <div class="bento">
+    <article class="b ict panel rv">
+      <div><p class="kick">Website, 3D en scroll</p><h3>Inter Car Trading</h3><p>Een autohandel tussen Nederland, België en Spanje. De site vertelt het verhaal in zes filmische bedrijven terwijl je scrolt, gebouwd met Three.js en GSAP in één los HTML bestand.</p></div>
+      <div class="duo"><img src="/assets/img/intercartrading-koplamp.jpg" alt="Inter Car Trading, koplamp" width="1400" height="933" loading="lazy"><img src="/assets/img/intercartrading-wiel.jpg" alt="Inter Car Trading, wiel" width="933" height="1400" loading="lazy"></div>
+      <div class="tags"><span>Three.js</span><span>GSAP</span><span>Claude</span><a href="/cases/intercartrading/" style="font-size:13px;margin-left:auto">Bekijk de case &rarr;</a></div>
+    </article>
+    <article class="b site panel rv">
+      <div><p class="kick">Website en tool</p><h3>Boost Check</h3><p>Een test die ondernemers in een paar minuten laat zien waar hun merk en website groeikansen laten liggen. Ontworpen en gebouwd met Claude.</p></div>
+      <img src="/assets/img/pj2/bl-check.jpg" alt="Boost Check op boostlab-agency.nl" width="1440" height="900" loading="lazy">
+      <div class="tags"><a href="/boost-check/" style="font-size:13px">Probeer hem &rarr;</a></div>
+    </article>
+    <article class="b bot panel rv">
+      <div><p class="kick">Automatisering</p><h3>Padelbot</h3><p>Boekt onze vaste baan op het moment dat die vrijkomt. Draait in de cloud, ook als mijn laptop uit staat.</p></div>
+      <div class="flowchart" aria-label="Werking padelbot"><div><i></i>Tijdschema start de run</div><div><i></i>Script logt in op de ClubApp</div><div><i></i>Baan en spelers kiezen</div><div><i></i>Boeking bevestigd</div></div>
+      <div class="tags"><span>Claude Code</span><span>GitHub Actions</span></div>
+    </article>
+    <article class="b skills panel rv">
+      <div><p class="kick">Eigen AI-werkstromen</p><h3>Skills voor mijn studio</h3><p>Vaste taken als herhaalbare opdrachten voor Claude, zodat het werk elke keer op dezelfde manier goed gaat.</p></div>
+      <div class="skl"><div><b>Acquisitie-assistent</b><span>Vindt bedrijven met een zwakke website en zet een persoonlijke mail klaar als concept in Outlook.</span></div><div><b>Ads-waakhond</b><span>Controleert elke week de zoektermen van mijn Google Ads en zegt waar geld weglekt.</span></div></div>
+    </article>
+    <article class="b me panel rv">
+      <div><p class="kick">Website</p><h3>boostlab-agency.nl</h3><p>De site van mijn studio, inclusief formulieren, meting en landingspagina's. Ontworpen en gebouwd met Claude, live via GitHub en Vercel. Deze portfolio ook.</p></div>
+      <img src="/assets/img/pj2/bl-home.jpg" alt="Homepage boostlab-agency.nl" width="1440" height="900" loading="lazy">
+    </article>
+  </div>
+</section>
 
-  <section class="proj" id="ict" aria-labelledby="ict-t">
-    <div class="wrap proj__head">
-      <h2 id="ict-t">Inter Car Trading</h2>
-      <dl class="meta">
-        <div><dt>Wat</dt><dd>Website</dd></div>
-        <div><dt>Rol</dt><dd>Concept, ontwerp, code</dd></div>
-        <div><dt>Voor</dt><dd>Inter Car Trading</dd></div>
-        <div><dt>Jaar</dt><dd>2026</dd></div>
-      </dl>
-      <div class="proj__txt">
-        <p>Een autohandel die Nederland, België en Spanje verbindt. De website is een filmische scrollervaring in zes bedrijven, gebouwd met Three.js en GSAP.</p>
-        <p><a class="more" href="/cases/intercartrading/">Lees de volledige case</a></p>
-      </div>
-    </div>
-    <div class="strip" tabindex="0" aria-label="Beelden Inter Car Trading">
-        <figure><img src="/assets/img/intercartrading-koplamp.jpg" alt="Inter Car Trading, koplamp" width="1400" height="933" loading="lazy"><figcaption>Koplamp</figcaption></figure>
-        <figure><img src="/assets/img/intercartrading-wiel.jpg" alt="Inter Car Trading, wiel" width="933" height="1400" loading="lazy"><figcaption>Wiel</figcaption></figure>
-        <figure><img src="/assets/img/intercartrading-teller.jpg" alt="Inter Car Trading, teller" width="1400" height="934" loading="lazy"><figcaption>Teller</figcaption></figure>
-        <figure><img src="/assets/img/intercartrading-garage.jpg" alt="Inter Car Trading, garage" width="1200" height="749" loading="lazy"><figcaption>Garage</figcaption></figure>
-    </div>
-    <div class="wrap strip__nav"><span class="count">4 beelden</span><span><button type="button" class="prev" aria-label="Vorige beeld">&larr;</button><button type="button" class="next" aria-label="Volgende beeld">&rarr;</button></span></div>
-  </section>
+<style>
+.ent{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.ent .panel{padding:clamp(20px,2.6vw,34px);display:flex;flex-direction:column;gap:16px}
+.ent p{color:var(--grey)}
+.ent .pics2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ent .pics2 img{border-radius:12px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.ent .wide img{border-radius:14px}
+@media (max-width:860px){.ent{grid-template-columns:1fr}}
+</style>
+<section class="sec wrap" id="ondernemen" aria-labelledby="ond-h">
+  <div class="sec__h"><div><p class="kick"><b>04</b> Ondernemen</p><h2 id="ond-h">Zelf iets opbouwen.</h2></div><p>Ik weet hoe het is om een merk vanaf nul neer te zetten en er klanten mee te winnen. Dat neem ik mee in elk project.</p></div>
+  <div class="ent">
+    <article class="panel rv wide"><p class="kick">Eigen studio, sinds 2025</p><h3>Boost Lab Agency</h3><p>Mijn studio in Tilburg voor merken en websites voor ondernemers. Ik doe alles zelf: van het merk en de website van de studio tot Google Ads, acquisitie en het werk voor klanten.</p><img src="/assets/img/pj2/bl-home.jpg" alt="Boost Lab Agency website" width="1440" height="900" loading="lazy"></article>
+    <article class="panel rv"><p class="kick">Eigen kledinglabel, 2021 tot 2025</p><h3>INTERLUDE</h3><p>Concept, naam, identiteit, labels, verpakking en fotografie. Een merk vanaf het eerste idee, met rust en eenvoud als uitgangspunt.</p><div class="pics2"><img src="/assets/img/case-interlude.jpg" alt="INTERLUDE campagnebeeld" width="683" height="1024" loading="lazy"><img src="/assets/img/case-interlude-2.jpg" alt="INTERLUDE fotografie" width="683" height="1024" loading="lazy"><img src="/assets/img/case-interlude-3.jpg" alt="INTERLUDE label en verpakking" width="819" height="1024" loading="lazy"></div><a href="/cases/interlude/" style="font-size:14px">Bekijk de case &rarr;</a></article>
+  </div>
+</section>
 
-  <section class="proj" id="interlude" aria-labelledby="interlude-t">
-    <div class="wrap proj__head">
-      <h2 id="interlude-t">INTERLUDE</h2>
-      <dl class="meta">
-        <div><dt>Wat</dt><dd>Merk vanaf nul</dd></div>
-        <div><dt>Rol</dt><dd>Oprichter</dd></div>
-        <div><dt>Voor</dt><dd>Eigen kledinglabel</dd></div>
-        <div><dt>Jaar</dt><dd>2021 tot 2025</dd></div>
-      </dl>
-      <div class="proj__txt">
-        <p>Mijn eigen kledinglabel. Ik bedacht het concept en de naam, ontwierp de identiteit, de labels en de verpakking, en regisseerde de fotografie. Rust en eenvoud als uitgangspunt.</p>
-        <p><a class="more" href="/cases/interlude/">Lees de volledige case</a></p>
-      </div>
-    </div>
-    <div class="strip" tabindex="0" aria-label="Beelden INTERLUDE">
-        <figure><img src="/assets/img/case-interlude.jpg" alt="INTERLUDE, campagne" width="683" height="1024" loading="lazy"><figcaption>Campagne</figcaption></figure>
-        <figure><img src="/assets/img/case-interlude-2.jpg" alt="INTERLUDE, fotografie" width="683" height="1024" loading="lazy"><figcaption>Fotografie</figcaption></figure>
-        <figure><img src="/assets/img/case-interlude-3.jpg" alt="INTERLUDE, label en verpakking" width="819" height="1024" loading="lazy"><figcaption>Label en verpakking</figcaption></figure>
-    </div>
-    <div class="wrap strip__nav"><span class="count">3 beelden</span><span><button type="button" class="prev" aria-label="Vorige beeld">&larr;</button><button type="button" class="next" aria-label="Volgende beeld">&rarr;</button></span></div>
-  </section>
+<style>
+.clients{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.cl{display:block}
+.cl .climg{display:block;border-radius:18px;overflow:hidden;margin-bottom:12px;border:1px solid var(--line)}
+.cl img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.cl:hover img{transform:scale(1.05)}
+.cl b{display:block;font-weight:500}
+.cl span{font-size:14px;color:var(--grey)}
+.cl:hover b{color:var(--acc)}
+@media (max-width:860px){.clients{grid-template-columns:1fr 1fr}}
+.cm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,3vw,40px);padding:clamp(22px,3vw,40px);align-items:center;margin-top:16px}
+.cm p{color:#CFCDC8;margin-top:12px;max-width:54ch}
+.cm img{border-radius:16px}
+@media (max-width:860px){.cm{grid-template-columns:1fr}}
+</style>
+<section class="sec wrap" id="klanten" aria-labelledby="kl-h">
+  <div class="sec__h"><div><p class="kick"><b>05</b> Klantwerk</p><h2 id="kl-h">Voor klanten gemaakt.</h2></div><p>Verpakkingen, campagnes, identiteiten en websites voor ondernemers, via mijn studio. Klik door voor de volledige case.</p></div>
+  <div class="clients">
+<a class="cl rv" href="/cases/coca-cola/"><span class="climg"><img src="/assets/img/case-coca-cola.jpg" alt="Coca-Cola Europacific Partners" width="1600" height="1065" loading="lazy"></span><b>Coca-Cola Europacific Partners</b><span>Packaging en interne campagne</span></a>
+<a class="cl rv" href="/cases/fysiofit-hilvarenbeek/"><span class="climg"><img src="/assets/img/case-fysiofit.jpg" alt="FysioFit Hilvarenbeek" width="1024" height="768" loading="lazy"></span><b>FysioFit Hilvarenbeek</b><span>Merk en website</span></a>
+<a class="cl rv" href="/cases/nap-works/"><span class="climg"><img src="/assets/img/nap-works-1.jpg" alt="NAP Works" width="1400" height="980" loading="lazy"></span><b>NAP Works</b><span>Verpakking</span></a>
+<a class="cl rv" href="/cases/tremakids/"><span class="climg"><img src="/assets/img/case-tremakids-3.jpg" alt="TremaKids" width="1024" height="910" loading="lazy"></span><b>TremaKids</b><span>Identiteit en campagnes</span></a>
+<a class="cl rv" href="/cases/la-vida-lux/"><span class="climg"><img src="/assets/img/case-la-vida-lux.jpg" alt="La Vida Lux" width="1536" height="1024" loading="lazy"></span><b>La Vida Lux</b><span>Billboard in Moraira</span></a>
+<a class="cl rv" href="/cases/spapens-kleeft/"><span class="climg"><img src="/assets/img/case-spapens-kleeft.jpg" alt="Spapens Kleeft" width="1400" height="1050" loading="lazy"></span><b>Spapens Kleeft</b><span>Website</span></a>
+<a class="cl rv" href="/cases/vloerenspecialist/"><span class="climg"><img src="/assets/img/case-vloerenspecialist.jpg" alt="Vloerenspecialist Tilburg" width="1024" height="768" loading="lazy"></span><b>Vloerenspecialist Tilburg</b><span>Website en onderhoud</span></a>
+<a class="cl rv" href="/cases/inspire040/"><span class="climg"><img src="/assets/img/case-inspire040.jpg" alt="INSPIRE040" width="1600" height="900" loading="lazy"></span><b>INSPIRE040</b><span>Presentatiesjabloon</span></a>
+  </div>
+  <article class="cm panel rv" id="clothes-minded">
+    <div><p class="kick">Afstuderen Avans, 2023</p><h3>Clothes Minded</h3><p>Waar komt je shirt vandaan? Scan een shirt met de app en het beeld kleurt oranje of paars, afhankelijk van hoe open het merk is over zijn productie. Daarna neemt een game je mee van katoenveld via fabriek naar distributiecentrum, met gesprekken over lonen, werkomstandigheden en milieu.</p><div class="b" style="padding:0;margin-top:18px"><div class="tags"><span>Concept</span><span>Game</span><span>AR</span><span>3D</span></div></div></div>
+    <img src="/assets/img/portfolio-jip/clothes-minded-1.jpg" alt="Clothes Minded game op een monitor" width="1600" height="1067" loading="lazy">
+  </article>
+</section>
 
-  <section class="proj" id="clothes-minded" aria-labelledby="clothes-minded-t">
-    <div class="wrap proj__head">
-      <h2 id="clothes-minded-t">Clothes Minded</h2>
-      <dl class="meta">
-        <div><dt>Wat</dt><dd>Game en AR</dd></div>
-        <div><dt>Rol</dt><dd>Concept, game, AR, 3D</dd></div>
-        <div><dt>Voor</dt><dd>Afstuderen Avans Hogeschool</dd></div>
-        <div><dt>Jaar</dt><dd>2023</dd></div>
-      </dl>
-      <div class="proj__txt">
-        <p>Mijn afstudeerproject. Scan je een shirt met de app, dan kleurt het beeld oranje of paars, afhankelijk van hoe open het merk is over zijn productie. Daarna start een game die je meeneemt van katoenveld via fabriek naar distributiecentrum, met onderweg gesprekken over lonen, werkomstandigheden en milieu.</p>
-      </div>
+<style>
+.over{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,64px)}
+.over .lead2{font-size:clamp(22px,2.2vw,32px);line-height:1.25;letter-spacing:-.02em;font-weight:500}
+.over .txt p{color:#CFCDC8;margin-top:14px;max-width:60ch}
+.cv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:clamp(36px,4vw,56px)}
+.cv .panel{padding:24px}
+.cv h4{font-size:13px;font-weight:400;color:var(--grey);margin-bottom:10px}
+.cv ul{list-style:none}
+.cv li{display:grid;grid-template-columns:118px minmax(0,1fr);gap:14px;padding:11px 0;border-top:1px solid var(--line);font-size:15px}
+.cv li span{color:var(--grey);font-size:14px}
+.cv li small{display:block;color:var(--grey);font-size:14px}
+@media (max-width:860px){.over,.cv{grid-template-columns:1fr}}
+</style>
+<section class="sec wrap" id="over" aria-labelledby="over-h">
+  <div class="sec__h"><div><p class="kick"><b>06</b> Over</p><h2 id="over-h">Hoi, ik ben Jip.</h2></div></div>
+  <div class="over">
+    <p class="lead2">Ik studeerde Communication &amp; Multimedia Design aan Avans en werk op het snijvlak van merk, ontwerp en techniek.</p>
+    <div class="txt">
+      <p>Ik begon bij Mondiaen als pedagogisch medewerker op de sport BSO en ben er sinds 2022 brand specialist. Ik ken de organisatie dus van de werkvloer tot het bestuur, en dat merk je aan hoe ik ontwerp voor scholen en opvang.</p>
+      <p>Ik denk graag mee in strategie, maar word het blijst als iets ook echt aan de gevel hangt of live staat. Daarom leer ik mezelf steeds meer bouwen, met AI als vaste collega.</p>
     </div>
-    <div class="strip" tabindex="0" aria-label="Beelden Clothes Minded">
-        <figure><img src="/assets/img/portfolio-jip/clothes-minded-1.jpg" alt="Clothes Minded, de game" width="1600" height="1067" loading="lazy"><figcaption>De game</figcaption></figure>
-        <figure><img src="/assets/img/portfolio-jip/clothes-minded-2.jpg" alt="Clothes Minded, op laptop" width="1600" height="1067" loading="lazy"><figcaption>Op laptop</figcaption></figure>
-        <figure><img src="/assets/img/portfolio-jip/clothes-minded-game.jpg" alt="Clothes Minded, spelwereld" width="1600" height="450" loading="lazy"><figcaption>Spelwereld</figcaption></figure>
-    </div>
-    <div class="wrap strip__nav"><span class="count">3 beelden</span><span><button type="button" class="prev" aria-label="Vorige beeld">&larr;</button><button type="button" class="next" aria-label="Volgende beeld">&rarr;</button></span></div>
-  </section>
-
-  <section class="cl wrap" aria-labelledby="cl-t">
-    <div class="sec-h"><h2 id="cl-t">Ook gemaakt</h2><span class="label">Voor klanten van Boost Lab</span></div>
-    <p class="intro">Naast mijn werk bij Mondiaen maak ik merken, verpakkingen en websites voor ondernemers. Elk project heeft een eigen case.</p>
-    <div class="cards">
-      <a href="/cases/coca-cola/"><img src="/assets/img/case-coca-cola.jpg" alt="" loading="lazy"><b>Coca-Cola Europacific Partners</b><span>Packaging en interne campagne</span></a>
-      <a href="/cases/fysiofit-hilvarenbeek/"><img src="/assets/img/case-fysiofit.jpg" alt="" loading="lazy"><b>FysioFit Hilvarenbeek</b><span>Merk en website</span></a>
-      <a href="/cases/nap-works/"><img src="/assets/img/nap-works-1.jpg" alt="" loading="lazy"><b>NAP Works</b><span>Verpakking</span></a>
-      <a href="/cases/tremakids/"><img src="/assets/img/case-tremakids-3.jpg" alt="" loading="lazy"><b>TremaKids</b><span>Identiteit en campagnes</span></a>
-      <a href="/cases/la-vida-lux/"><img src="/assets/img/case-la-vida-lux.jpg" alt="" loading="lazy"><b>La Vida Lux</b><span>Billboard</span></a>
-      <a href="/cases/spapens-kleeft/"><img src="/assets/img/case-spapens-kleeft.jpg" alt="" loading="lazy"><b>Spapens Kleeft</b><span>Website</span></a>
-      <a href="/cases/vloerenspecialist/"><img src="/assets/img/case-vloerenspecialist.jpg" alt="" loading="lazy"><b>Vloerenspecialist Tilburg</b><span>Website en onderhoud</span></a>
-      <a href="/cases/inspire040/"><img src="/assets/img/case-inspire040.jpg" alt="" loading="lazy"><b>INSPIRE040</b><span>Presentatiesjabloon</span></a>
-    </div>
-  </section>
-
-  <section class="over wrap" id="over" aria-labelledby="over-t">
-    <div class="sec-h"><h2 id="over-t">Over</h2></div>
-    <div class="over__grid">
-      <p class="over__lead">Ik ben Jip. Ik studeerde Communication &amp; Multimedia Design aan Avans en werk sindsdien op het snijvlak van merk, ontwerp en techniek.</p>
-      <div class="over__txt">
-        <p>Ik begon bij Mondiaen als pedagogisch medewerker op de sport BSO. Daardoor ken ik de organisatie ook van de werkvloer, en dat merk je aan hoe ik ontwerp voor scholen en opvang. Sinds 2022 ben ik er brand specialist.</p>
-        <p>Ik denk graag mee in strategie, maar word het blijst als iets ook echt aan de gevel hangt. Websites ontwerp en bouw ik zelf, steeds vaker samen met AI.</p>
-      </div>
-    </div>
-    <div class="cv">
-      <div>
-        <h3>Werk</h3>
-        <ul>
-          <li><span>2025 tot nu</span><div>Boost Lab Agency<small>Eigenaar, branding specialist</small></div></li>
-          <li><span>2022 tot nu</span><div>Mondiaen<small>Brand specialist</small></div></li>
-          <li><span>2021 tot 2025</span><div>INTERLUDE<small>Oprichter kledinglabel</small></div></li>
-          <li><span>2020 tot 2022</span><div>Stranger Society<small>Design en development</small></div></li>
-          <li><span>2018 tot 2022</span><div>Mondiaen<small>Pedagogisch medewerker, sport BSO</small></div></li>
-        </ul>
-      </div>
-      <div>
-        <h3>Opleiding</h3>
-        <ul>
-          <li><span>2026</span><div>Branding Specialist<small>Competence Factory</small></div></li>
-          <li><span>2018 tot 2022</span><div>Communication &amp; Multimedia Design<small>Avans Hogeschool, Breda</small></div></li>
-          <li><span>2020 tot 2021</span><div>Minor Digital Nomads<small>Avans Hogeschool</small></div></li>
-        </ul>
-        <div class="tools"><h3>Gereedschap</h3><p>Illustrator, Photoshop, InDesign, Premiere Pro, Figma, Blender, HTML, CSS, JavaScript, WordPress en Claude.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="contact wrap" id="contact" aria-labelledby="contact-t">
-    <p class="label" id="contact-t">Contact</p>
-    <a class="mail" href="mailto:jip@boostlab-agency.nl?subject=Portfolio">jip@boostlab&#8209;agency.nl</a>
-  </section>
+  </div>
+  <div class="cv">
+    <div class="panel rv"><h4>Werk</h4><ul>
+      <li><span>2025 tot nu</span><div>Boost Lab Agency<small>Eigenaar, branding specialist</small></div></li>
+      <li><span>2022 tot nu</span><div>Mondiaen<small>Brand specialist</small></div></li>
+      <li><span>2021 tot 2025</span><div>INTERLUDE<small>Oprichter kledinglabel</small></div></li>
+      <li><span>2020 tot 2022</span><div>Stranger Society<small>Design en development</small></div></li>
+      <li><span>2018 tot 2022</span><div>Mondiaen<small>Pedagogisch medewerker, sport BSO</small></div></li>
+    </ul></div>
+    <div class="panel rv"><h4>Opleiding</h4><ul>
+      <li><span>2026</span><div>Branding Specialist<small>Competence Factory</small></div></li>
+      <li><span>2018 tot 2022</span><div>Communication &amp; Multimedia Design<small>Avans Hogeschool, Breda</small></div></li>
+      <li><span>2020 tot 2021</span><div>Minor Digital Nomads<small>Avans Hogeschool</small></div></li>
+    </ul><h4 style="margin-top:22px">Gereedschap</h4><p style="color:#CFCDC8;font-size:15px">Illustrator, Photoshop, InDesign, Premiere Pro, Figma, Blender, HTML, CSS, JavaScript, WordPress, Claude en Claude Code.</p></div>
+  </div>
+</section>
 
 </main>
 
-<footer class="foot">
-  <span>Jip Sanders van Well, Tilburg</span>
-  <a href="tel:+31642822966">06 42 82 29 66</a>
-  <a href="/">Mijn studio, Boost Lab Agency</a>
+<style>
+.foot{position:relative;margin-top:clamp(100px,12vw,180px);padding:clamp(60px,8vw,110px) var(--gut) 0;overflow:hidden;isolation:isolate;text-align:center}
+.foot::before{content:'';position:absolute;left:var(--mx,50%);bottom:-35%;width:90vw;height:70vw;max-height:900px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(255,91,20,.55),rgba(122,28,5,.25) 55%,transparent 75%);z-index:-1;transition:left .6s cubic-bezier(.2,.7,.2,1)}
+.foot .kick{text-align:center}
+.foot .mail{display:inline-block;font-weight:500;font-size:clamp(30px,5vw,80px);letter-spacing:-.04em;line-height:1}
+.foot .mail:hover{color:var(--acc)}
+.foot .row{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 28px;margin-top:22px;font-size:14px;color:#CFCDC8}
+.foot .row a:hover{color:#fff}
+.foot .word{margin-top:clamp(50px,7vw,100px);font-weight:600;font-size:clamp(44px,12.4vw,210px);letter-spacing:-.065em;line-height:.8;white-space:nowrap;background:linear-gradient(180deg,#fff 10%,rgba(255,255,255,.08));-webkit-background-clip:text;background-clip:text;color:transparent;transform:translateY(.12em)}
+.consent-bar{position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:9999;max-width:540px;margin-inline:auto;padding:16px 18px;background:rgba(24,24,27,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--ink);border:1px solid var(--line);border-radius:20px;font-size:14px;line-height:1.5}
+.consent-bar p{margin:0 0 12px}
+.consent-bar__actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.consent-bar__btn{cursor:pointer;border:0;padding:10px 16px;font:inherit;font-size:13px;font-weight:600;background:var(--ink);color:#111;border-radius:100px}
+.consent-bar__btn--ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+</style>
+<footer class="foot" id="contact">
+  <p class="kick">Samen iets maken?</p>
+  <a class="mail" href="mailto:jip@boostlab-agency.nl?subject=Portfolio">jip@boostlab-agency.nl</a>
+  <div class="row"><a href="tel:+31642822966">06 42 82 29 66</a><span>Tilburg</span><a href="/">Mijn studio, Boost Lab Agency</a></div>
+  <div class="word" aria-hidden="true">Sanders van Well</div>
 </footer>
 
 <script>
 {
-  document.querySelectorAll('.proj').forEach(function(sec){
-    var s=sec.querySelector('.strip'), figs=[].slice.call(s.querySelectorAll('figure'));
-    function go(dir){
-      var x=s.scrollLeft, target=null;
-      if(dir>0){ target=figs.find(function(f){return f.offsetLeft-s.offsetLeft>x+8;}); }
-      else { for(var i=figs.length-1;i>=0;i--){ if(figs[i].offsetLeft-s.offsetLeft<x-8){target=figs[i];break;} } }
-      if(target) s.scrollTo({left:target.offsetLeft-s.offsetLeft-parseFloat(getComputedStyle(s).paddingLeft),behavior:'smooth'});
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* 1. Gloeiende golfvorm in de hero */
+const cv = document.getElementById('wave'), ctx = cv.getContext('2d');
+let W = 0, H = 0, dpr = Math.min(devicePixelRatio || 1, 2), t = 0, run = true;
+function size() { W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
+size(); addEventListener('resize', size);
+function draw() {
+  ctx.clearRect(0, 0, W, H);
+  const cx = W / 2, cy = H * 0.5, R = Math.min(W, H) * 0.36;
+  const g = ctx.createRadialGradient(cx, cy, 0, cx, cy, R * 1.6);
+  g.addColorStop(0, 'rgba(255,91,20,0.22)'); g.addColorStop(1, 'rgba(255,91,20,0)');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  const lines = 46;
+  for (let i = 0; i < lines; i++) {
+    const k = i / (lines - 1), y0 = cy + (k - 0.5) * R * 2;
+    const half = Math.sqrt(Math.max(0, 1 - Math.pow((k - 0.5) * 2, 2))) * R * 1.25;
+    if (half < 2) continue;
+    ctx.beginPath();
+    for (let x = -half; x <= half; x += 6) {
+      const u = x / half;
+      const yy = y0 + Math.sin(u * 3.1 + t * 1.1 + k * 6) * R * 0.09 * (1 - u * u) + Math.sin(u * 7 - t * 0.7 + k * 3) * R * 0.025;
+      x === -half ? ctx.moveTo(cx + x, yy) : ctx.lineTo(cx + x, yy);
     }
-    sec.querySelector('.next').addEventListener('click',function(){go(1)});
-    sec.querySelector('.prev').addEventListener('click',function(){go(-1)});
-    s.addEventListener('keydown',function(e){ if(e.key==='ArrowRight'){e.preventDefault();go(1)} if(e.key==='ArrowLeft'){e.preventDefault();go(-1)} });
+    const a = 0.16 + 0.55 * Math.pow(Math.sin(k * Math.PI), 2);
+    ctx.strokeStyle = `rgba(${255},${Math.round(70 + 90 * k)},${Math.round(20 + 30 * k)},${a})`;
+    ctx.lineWidth = 1.2; ctx.stroke();
+  }
+}
+function loop() { if (run) { t += 0.012; draw(); } requestAnimationFrame(loop); }
+draw(); if (!reduce) requestAnimationFrame(loop);
+new IntersectionObserver(es => es.forEach(x => run = x.isIntersecting)).observe(cv);
+
+/* 2. Tekst licht woord voor woord op tijdens scrollen */
+const mf = document.getElementById('mf');
+const acc = mf.querySelector('.acc-src'), accText = acc ? acc.textContent : '';
+if (acc) acc.remove();
+const words = mf.textContent.trim().split(/\s+/);
+mf.innerHTML = words.map(w => `<span class="w">${w}</span>`).join(' ') + (accText ? ' ' + accText.split(/\s+/).map(w => `<span class="w acc">${w}</span>`).join(' ') : '');
+const ws = [...mf.querySelectorAll('.w')];
+function lightUp() {
+  const r = mf.getBoundingClientRect(), vh = innerHeight;
+  const p = Math.min(1, Math.max(0, (vh * 0.85 - r.top) / (r.height + vh * 0.35)));
+  const n = Math.round(p * ws.length);
+  ws.forEach((w, i) => w.classList.toggle('lit', reduce || i < n));
+}
+addEventListener('scroll', lightUp, { passive: true }); lightUp();
+
+/* 3. Panelen verschijnen bij binnenkomst */
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { rootMargin: '0px 0px -8% 0px' });
+document.querySelectorAll('.rv').forEach(el => reduce ? el.classList.add('in') : io.observe(el));
+
+/* 4. Stappen per traject (tabs met pijltjestoetsen) */
+document.querySelectorAll('.proc').forEach(proc => {
+  const tabs = [...proc.querySelectorAll('[role=tab]')];
+  function pick(i, focus) {
+    tabs.forEach((b, j) => {
+      const on = i === j, panel = document.getElementById(b.getAttribute('aria-controls'));
+      b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; panel.hidden = !on;
+    });
+    if (focus) tabs[i].focus();
+  }
+  tabs.forEach((b, i) => {
+    b.addEventListener('click', () => pick(i));
+    b.addEventListener('keydown', ev => {
+      if (['ArrowDown', 'ArrowRight'].includes(ev.key)) { ev.preventDefault(); pick((i + 1) % tabs.length, true); }
+      if (['ArrowUp', 'ArrowLeft'].includes(ev.key)) { ev.preventDefault(); pick((i - 1 + tabs.length) % tabs.length, true); }
+    });
   });
+});
+
+/* 5. Zwevende kaarten bewegen mee met scrollen */
+const fl = [...document.querySelectorAll('.float')], head = document.querySelector('.aihead');
+function par() {
+  const r = head.getBoundingClientRect(), c = r.top + r.height / 2 - innerHeight / 2;
+  fl.forEach(f => f.style.transform = `translateY(${Math.max(-70, Math.min(70, -c * parseFloat(f.dataset.depth)))}px)`);
+}
+if (!reduce) { addEventListener('scroll', par, { passive: true }); par(); }
+
+/* 6. Gloed onderaan volgt de muis */
+const foot = document.querySelector('.foot');
+foot.addEventListener('pointermove', ev => { const r = foot.getBoundingClientRect(); foot.style.setProperty('--mx', ((ev.clientX - r.left) / r.width * 100) + '%'); });
 }
 </script>
 </body>
