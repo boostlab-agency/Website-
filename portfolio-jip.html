@@ -42,6 +42,36 @@ h3{font-weight:500;font-size:clamp(34px,4.4vw,68px);letter-spacing:-.04em;line-h
 </head>
 <body>
 <a href="#werk" class="skip">Direct naar het werk</a>
+<style>
+.loader{position:fixed;inset:0;z-index:200;background:var(--bg);display:grid;place-items:center;transition:opacity .7s ease .1s,visibility .8s}
+body.ready .loader{opacity:0;visibility:hidden}
+.loader svg{width:min(46vw,230px);overflow:visible}
+.loader .d{transform:translate(0,0);transition:transform .9s cubic-bezier(.6,0,.2,1)}
+.loader .d circle.dot{fill:var(--acc)}
+.loader .d circle.ring{fill:none;stroke:var(--acc);stroke-width:1.4;stroke-dasharray:120;stroke-dashoffset:120;transition:stroke-dashoffset 1s ease .7s}
+.loader.go .d{transform:translate(var(--x),var(--y))}
+.loader.go .d circle.ring{stroke-dashoffset:0}
+.loader .core{fill:var(--acc);filter:drop-shadow(0 0 18px var(--acc));transform-box:fill-box;transform-origin:center;transform:scale(0);transition:transform .8s cubic-bezier(.3,1.6,.5,1) 1.2s}
+.loader.go .core{transform:scale(1)}
+.ln{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
+.ln>span{display:block;transform:translateY(108%);transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.ln+.ln>span{transition-delay:.12s}
+body.ready .ln>span{transform:none}
+.fadeup{opacity:0;transform:translateY(18px);transition:opacity 1s ease .45s,transform 1s cubic-bezier(.2,.8,.2,1) .45s}
+body.ready .fadeup{opacity:1;transform:none}
+.rh{clip-path:inset(0 0 100% 0);transform:translateY(.35em);transition:clip-path 1.1s cubic-bezier(.2,.8,.2,1),transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.rh.in{clip-path:inset(-10% -5% -20% -5%);transform:none}
+</style>
+<div class="loader" aria-hidden="true"><svg viewBox="-60 -60 120 120">
+  <g class="d" style="--x:0px;--y:0px"><circle class="ring" r="19"/><circle class="dot" r="2.6"/></g>
+  <g class="d" style="--x:19px;--y:0px"><circle class="ring" r="19"/><circle class="dot" r="2.6"/></g>
+  <g class="d" style="--x:-19px;--y:0px"><circle class="ring" r="19"/><circle class="dot" r="2.6"/></g>
+  <g class="d" style="--x:9.5px;--y:16.45px"><circle class="ring" r="19"/><circle class="dot" r="2.6"/></g>
+  <g class="d" style="--x:-9.5px;--y:16.45px"><circle class="ring" r="19"/><circle class="dot" r="2.6"/></g>
+  <g class="d" style="--x:9.5px;--y:-16.45px"><circle class="ring" r="19"/><circle class="dot" r="2.6"/></g>
+  <g class="d" style="--x:-9.5px;--y:-16.45px"><circle class="ring" r="19"/><circle class="dot" r="2.6"/></g>
+  <circle class="core" r="6"/>
+</svg></div>
 
 <style>
 .nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:4px;padding:6px;border-radius:100px;background:rgba(24,24,27,.62);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);font-size:14px}
@@ -67,8 +97,9 @@ h3{font-weight:500;font-size:clamp(34px,4.4vw,68px);letter-spacing:-.04em;line-h
 .hero__in{text-align:center;max-width:1200px}
 .hero .kick{font-size:14px;color:#D9D6D0;margin-bottom:22px}
 .hero h1{font-weight:500;font-size:clamp(52px,10.4vw,176px);letter-spacing:-.06em;line-height:.88;text-shadow:0 10px 60px rgba(0,0,0,.35)}
-.hero h1 span{display:block}
+
 .hero p.sub{margin:28px auto 0;max-width:46ch;color:#CFCDC8;font-size:clamp(16px,1.3vw,19px)}
+.hero .portrait.fadeup{transition-delay:.7s}
 .portrait{position:absolute;right:var(--gut);bottom:0;width:min(23vw,300px);z-index:-1;opacity:.95;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent);mask-image:linear-gradient(180deg,#000 70%,transparent)}
 .scrollhint{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font-size:12px;color:var(--grey);display:flex;flex-direction:column;align-items:center;gap:8px}
 .scrollhint i{width:1px;height:34px;background:linear-gradient(var(--grey),transparent);animation:drip 2s infinite}
@@ -78,10 +109,10 @@ h3{font-weight:500;font-size:clamp(34px,4.4vw,68px);letter-spacing:-.04em;line-h
 <section class="hero" aria-label="Introductie">
   <canvas id="wave" aria-hidden="true"></canvas>
   <div class="hero__in">
-    <p class="kick">Branding specialist en designer uit Tilburg</p>
-    <h1><span>Jip</span><span>Sanders van Well</span></h1>
-    <p class="sub">Ik begeleid rebrandings van eerste sessie tot gevel, vertaal merken naar campagnes en bouw websites en tools met AI.</p>
-    <img src="/assets/img/portfolio-jip/jip-portret.webp" alt="Portret van Jip Sanders van Well" width="998" height="958" class="portrait">
+    <p class="kick fadeup">Branding specialist en designer uit Tilburg</p>
+    <h1><span class="ln"><span>Jip</span></span><span class="ln"><span>Sanders van Well</span></span></h1>
+    <p class="sub fadeup">Ik begeleid rebrandings van eerste sessie tot gevel, vertaal merken naar campagnes en bouw websites en tools met AI.</p>
+    <img src="/assets/img/portfolio-jip/jip-portret.webp" alt="Portret van Jip Sanders van Well" width="998" height="958" class="portrait fadeup">
   </div>
   <span class="scrollhint" aria-hidden="true">Scroll<i></i></span>
 </section>
@@ -92,6 +123,9 @@ h3{font-weight:500;font-size:clamp(34px,4.4vw,68px);letter-spacing:-.04em;line-h
 .manifest .w{color:var(--dim);transition:color .25s}
 .manifest .w.lit{color:var(--ink)}
 .manifest .w.acc.lit{color:var(--acc)}
+.pill{display:inline-block;width:1.9em;height:.82em;border-radius:100px;overflow:hidden;vertical-align:-.04em;transform:scale(0);transition:transform .6s cubic-bezier(.3,1.5,.5,1);background:#222}
+.pill.lit{transform:scale(1)}
+.pill img{width:100%;height:100%;object-fit:cover}
 .pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(56px,7vw,100px)}
 .pillar{padding:28px;min-height:240px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
 .pillar::before{content:'';position:absolute;width:260px;height:260px;right:-90px;top:-110px;border-radius:50%;background:radial-gradient(var(--acc),transparent 65%);opacity:.18;transition:opacity .4s}
@@ -103,7 +137,7 @@ h3{font-weight:500;font-size:clamp(34px,4.4vw,68px);letter-spacing:-.04em;line-h
 @media (max-width:860px){.pillars{grid-template-columns:1fr}.pillar{min-height:0}}
 </style>
 <section class="manifest wrap" aria-label="Over mijn werk">
-  <p id="mf">Ik ontwerp merken die overal kloppen. Ik zit met teams aan tafel, maak keuzes zichtbaar en zorg dat een merk landt, in een brandbook, op een gevel en in een campagne. En wat ik nodig heb, <span class="acc-src">bouw ik zelf met AI.</span></p>
+  <p id="mf" aria-label="Ik ontwerp merken die overal kloppen. Ik zit met teams aan tafel, maak keuzes zichtbaar en zorg dat een merk landt, in een brandbook, op een gevel en in een campagne. En wat ik nodig heb, bouw ik zelf met AI."><span class="w">Ik</span> <span class="w">ontwerp</span> <span class="w">merken</span> <span class="pill" aria-hidden="true"><img src="/assets/img/pj2/pill-mondiaen.jpg" alt="" loading="lazy"></span> <span class="w">die</span> <span class="w">overal</span> <span class="w">kloppen.</span> <span class="w">Ik</span> <span class="w">zit</span> <span class="w">met</span> <span class="w">teams</span> <span class="pill" aria-hidden="true"><img src="/assets/img/pj2/pill-cocon.jpg" alt="" loading="lazy"></span> <span class="w">aan</span> <span class="w">tafel,</span> <span class="w">maak</span> <span class="w">keuzes</span> <span class="w">zichtbaar</span> <span class="w">en</span> <span class="w">zorg</span> <span class="w">dat</span> <span class="w">een</span> <span class="w">merk</span> <span class="w">landt,</span> <span class="w">in</span> <span class="w">een</span> <span class="w">brandbook,</span> <span class="w">op</span> <span class="w">een</span> <span class="w">gevel</span> <span class="pill" aria-hidden="true"><img src="/assets/img/pj2/pill-agnes.jpg" alt="" loading="lazy"></span> <span class="w">en</span> <span class="w">in</span> <span class="w">een</span> <span class="w">campagne.</span> <span class="w">En</span> <span class="w">wat</span> <span class="w">ik</span> <span class="w">nodig</span> <span class="w">heb,</span> <span class="w acc">bouw</span> <span class="w acc">ik</span> <span class="w acc">zelf</span> <span class="pill" aria-hidden="true"><img src="/assets/img/pj2/pill-ict.jpg" alt="" loading="lazy"></span> <span class="w acc">met</span> <span class="w acc">AI.</span></p>
   <div class="pillars">
     <div class="pillar panel rv"><div><h3>Rebranding</h3><p>Van sessie met het team tot brandbook en belettering. Voor kindercampussen, scholen en een hele organisatie.</p></div><a href="#werk">Bekijk de trajecten &rarr;</a></div>
     <div class="pillar panel rv"><div><h3>Merksessies</h3><p>Workshops waarin een team zelf ontdekt wie het is. De basis voor elke ontwerpkeuze daarna.</p></div><a href="#sessies">Bekijk de sessies &rarr;</a></div>
@@ -116,7 +150,7 @@ h3{font-weight:500;font-size:clamp(34px,4.4vw,68px);letter-spacing:-.04em;line-h
 .sec__h{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:clamp(32px,4vw,56px)}
 .sec__h p{color:var(--grey);max-width:48ch}
 @media (max-width:860px){.sec__h{grid-template-columns:1fr}}
-.case{padding:clamp(22px,3vw,44px);margin-bottom:20px}
+.case{padding:clamp(22px,3vw,44px);margin-bottom:20px;transform-origin:50% 0;will-change:transform}
 .case__head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 48px;margin-bottom:clamp(26px,3vw,40px)}
 .case__head .kick,.case__head h3{grid-column:1}
 .case__head .lead{grid-column:1;color:#CFCDC8;max-width:56ch}
@@ -151,9 +185,9 @@ h3{font-weight:500;font-size:clamp(34px,4.4vw,68px);letter-spacing:-.04em;line-h
 @media (max-width:860px){.more{grid-template-columns:1fr}}
 </style>
 <section class="sec wrap" id="werk" aria-labelledby="werk-h">
-  <div class="sec__h"><div><p class="kick"><b>01</b> Rebranding</p><h2 id="werk-h">Van eerste sessie tot op de gevel.</h2></div><p>Een rebranding is meer dan een logo. Hieronder zie je per traject de stappen: klik door om te zien hoe een merk ontstaat en hoe het daarna in gebruik komt.</p></div>
+  <div class="sec__h"><div><p class="kick"><b>01</b> Rebranding</p><h2 class="rh" id="werk-h">Van eerste sessie tot op de gevel.</h2></div><p>Een rebranding is meer dan een logo. Hieronder zie je per traject de stappen: klik door om te zien hoe een merk ontstaat en hoe het daarna in gebruik komt.</p></div>
   
-    <article class="case panel rv" id="mondiaen">
+    <article class="case panel" id="mondiaen">
       <header class="case__head">
         <p class="kick">Rebranding, implementatie</p>
         <h3>Mondiaen</h3>
@@ -165,7 +199,7 @@ h3{font-weight:500;font-size:clamp(34px,4.4vw,68px);letter-spacing:-.04em;line-h
         <div class="stages"><div class="stage on" role="tabpanel" id="mondiaen-p0" aria-labelledby="mondiaen-t0"><p class="stxt">Logo&#x27;s, kleur en typografie omgezet in sjablonen die collega&#x27;s zelf kunnen gebruiken: briefpapier, facturen en een PowerPoint template.</p><div class="pics n2"><figure><img src="/assets/img/pj2/mon-13.jpg" alt="Mondiaen, powerpoint template" width="1600" height="727" loading="lazy"><figcaption>PowerPoint template</figcaption></figure><figure><img src="/assets/img/pj2/mon-12.jpg" alt="Mondiaen, briefpapier en factuur" width="1600" height="710" loading="lazy"><figcaption>Briefpapier en factuur</figcaption></figure></div></div><div class="stage" role="tabpanel" id="mondiaen-p1" aria-labelledby="mondiaen-t1" hidden><p class="stxt">Een intern brandbook met heldere regels voor logo, kleur, typografie en beeld, zodat het merk ook klopt als ik er niet bij ben.</p><div class="pics n1"><figure><img src="/assets/img/pj2/mon-14.jpg" alt="Mondiaen, pagina&#x27;s uit het brandbook" width="1600" height="733" loading="lazy"><figcaption>Pagina&#x27;s uit het brandbook</figcaption></figure></div></div><div class="stage" role="tabpanel" id="mondiaen-p2" aria-labelledby="mondiaen-t2" hidden><p class="stxt">Het basislogo uitgewerkt tot een familie: Sportwereld, Peuterwereld, Groene wereld en Kindercampus, elk met een eigen kleur binnen hetzelfde systeem.</p><div class="pics n1"><figure><img src="/assets/img/portfolio-jip/mondiaen-locaties.jpg" alt="Mondiaen, locatiemerken" width="1600" height="1131" loading="lazy"><figcaption>Locatiemerken</figcaption></figure></div></div><div class="stage" role="tabpanel" id="mondiaen-p3" aria-labelledby="mondiaen-t3" hidden><p class="stxt">Elke basisschool houdt een eigen logo, met Mondiaen er vast naast in een verhouding van 65 tot 35. Ik schreef het handboek en de planning voor de invoering op alle scholen.</p><div class="pics n1"><figure><img src="/assets/img/pj2/mon-39.jpg" alt="Mondiaen, schoollogo&#x27;s samen met mondiaen" width="1600" height="705" loading="lazy"><figcaption>Schoollogo&#x27;s samen met Mondiaen</figcaption></figure></div></div><div class="stage" role="tabpanel" id="mondiaen-p4" aria-labelledby="mondiaen-t4" hidden><p class="stxt">Certificaten, flyers, welkomstkaarten, tijdlijnen, posters en vacatures. Alles in de nieuwe stijl, en herkenbaar als één organisatie.</p><div class="pics n2"><figure><img src="/assets/img/pj2/mon-38.jpg" alt="Mondiaen, posters" width="1600" height="826" loading="lazy"><figcaption>Posters</figcaption></figure><figure><img src="/assets/img/pj2/mon-31.jpg" alt="Mondiaen, save the date en uitnodiging" width="1600" height="824" loading="lazy"><figcaption>Save the date en uitnodiging</figcaption></figure></div></div><div class="stage" role="tabpanel" id="mondiaen-p5" aria-labelledby="mondiaen-t5" hidden><p class="stxt">Nieuwe websites voor de organisatie en de locaties, en een vaste lijn voor Instagram, Facebook, LinkedIn en YouTube.</p><div class="pics n2"><figure><img src="/assets/img/portfolio-jip/mondiaen-websites.jpg" alt="Mondiaen, de nieuwe websites" width="1600" height="891" loading="lazy"><figcaption>De nieuwe websites</figcaption></figure><figure><img src="/assets/img/pj2/mon-22.jpg" alt="Mondiaen, social media" width="1600" height="686" loading="lazy"><figcaption>Social media</figcaption></figure></div></div><div class="stage" role="tabpanel" id="mondiaen-p6" aria-labelledby="mondiaen-t6" hidden><p class="stxt">Na een half jaar toetsten we samen met Megawatt alle middelen aan de merkgids en het brandbook. Wat niet klopte, stuurden we bij.</p><div class="pics n1"><figure><img src="/assets/img/pj2/mon-36.jpg" alt="Mondiaen, uitingen voor locaties en intern" width="1600" height="761" loading="lazy"><figcaption>Uitingen voor locaties en intern</figcaption></figure></div></div></div>
       </div>
     </article>
-    <article class="case panel rv" id="cocon">
+    <article class="case panel" id="cocon">
       <header class="case__head">
         <p class="kick">Rebranding, kindercampus</p>
         <h3>De Cocon</h3>
@@ -177,7 +211,7 @@ h3{font-weight:500;font-size:clamp(34px,4.4vw,68px);letter-spacing:-.04em;line-h
         <div class="stages"><div class="stage on" role="tabpanel" id="cocon-p0" aria-labelledby="cocon-t0"><p class="stxt">We begonnen niet bij een logo maar bij de visie van de campus: wat wil je voor het kind, de ouder en de professional. Dat werd de basis voor alle keuzes.</p><div class="pics n1"><figure><img src="/assets/img/pj2/cocon-visie.jpg" alt="De Cocon, visie van de cocon" width="945" height="945" loading="lazy"><figcaption>Visie van De Cocon</figcaption></figure></div></div><div class="stage" role="tabpanel" id="cocon-p1" aria-labelledby="cocon-t1" hidden><p class="stxt">Op basis van een vragenlijst en inspiratie werkte ik zes stijlrichtingen uit, van spelen met letters tot een icoontje voor alles, elk getoond in logo en social.</p><div class="pics n2"><figure><img src="/assets/img/pj2/c1-38.jpg" alt="De Cocon, overzicht van zes richtingen" width="1600" height="1132" loading="lazy"><figcaption>Overzicht van zes richtingen</figcaption></figure><figure><img src="/assets/img/pj2/c1-9.jpg" alt="De Cocon, richting spelen met letters" width="1600" height="1132" loading="lazy"><figcaption>Richting spelen met letters</figcaption></figure></div></div><div class="stage" role="tabpanel" id="cocon-p2" aria-labelledby="cocon-t2" hidden><p class="stxt">In de tweede presentatie kozen we samen twee richtingen en toetsten ze aan vaste criteria: speels, passend bij Mondiaen, duidelijk voor kinderen en ouders, en leesbaar.</p><div class="pics n2"><figure><img src="/assets/img/pj2/c2-3.jpg" alt="De Cocon, gekozen richtingen" width="1600" height="1132" loading="lazy"><figcaption>Gekozen richtingen</figcaption></figure><figure><img src="/assets/img/pj2/c2-5.jpg" alt="De Cocon, criteria" width="1600" height="1132" loading="lazy"><figcaption>Criteria</figcaption></figure></div></div><div class="stage" role="tabpanel" id="cocon-p3" aria-labelledby="cocon-t3" hidden><p class="stxt">De vlinder werd het beeldmerk, met getekende lijnen en vormen als tweede laag. Het logo werkt los en naast Mondiaen.</p><div class="pics n2"><figure><img src="/assets/img/pj2/c2-14.jpg" alt="De Cocon, logo in kleurvarianten" width="1600" height="1132" loading="lazy"><figcaption>Logo in kleurvarianten</figcaption></figure><figure><img src="/assets/img/pj2/c2-19.jpg" alt="De Cocon, grafische lijnen" width="1600" height="1132" loading="lazy"><figcaption>Grafische lijnen</figcaption></figure></div></div><div class="stage" role="tabpanel" id="cocon-p4" aria-labelledby="cocon-t4" hidden><p class="stxt">Alles vastgelegd in een brandbook: beeldmerk, kleur, typografie en de getekende elementen.</p><div class="pics n3"><figure><img src="/assets/img/portfolio-jip/cocon-cover.jpg" alt="De Cocon, brandbook omslag" width="1287" height="910" loading="lazy"><figcaption>Brandbook omslag</figcaption></figure><figure><img src="/assets/img/portfolio-jip/cocon-elementen.jpg" alt="De Cocon, grafische elementen" width="1287" height="910" loading="lazy"><figcaption>Grafische elementen</figcaption></figure><figure><img src="/assets/img/portfolio-jip/cocon-kleur.jpg" alt="De Cocon, kleur" width="1287" height="910" loading="lazy"><figcaption>Kleur</figcaption></figure></div></div><div class="stage" role="tabpanel" id="cocon-p5" aria-labelledby="cocon-t5" hidden><p class="stxt">Daarna het merk in gebruik: social media, banners en een voorstel voor belettering van ramen, gevel en entree.</p><div class="pics n3"><figure><img src="/assets/img/pj2/c2-21.jpg" alt="De Cocon, banner" width="1600" height="1132" loading="lazy"><figcaption>Banner</figcaption></figure><figure><img src="/assets/img/portfolio-jip/cocon-social.jpg" alt="De Cocon, social media" width="1600" height="1067" loading="lazy"><figcaption>Social media</figcaption></figure><figure><img src="/assets/img/pj2/c2-15.jpg" alt="De Cocon, facebook" width="1600" height="1132" loading="lazy"><figcaption>Facebook</figcaption></figure></div></div></div>
       </div>
     </article>
-    <article class="case panel rv" id="agnes">
+    <article class="case panel" id="agnes">
       <header class="case__head">
         <p class="kick">Rebranding, basisschool</p>
         <h3>St. Agnes</h3>
@@ -211,7 +245,7 @@ h3{font-weight:500;font-size:clamp(34px,4.4vw,68px);letter-spacing:-.04em;line-h
 @media (max-width:860px){.flow{grid-template-columns:1fr 1fr}.decks{grid-template-columns:1fr}}
 </style>
 <section class="sec wrap" id="sessies" aria-labelledby="ses-h">
-  <div class="sec__h"><div><p class="kick"><b>02</b> Merksessies</p><h2 id="ses-h">Eerst begrijpen. Dan ontwerpen.</h2></div><p>Samen met Job van Stormlabel geef ik merksessies. Geen ontwerpen op tafel, wel een groot vel papier en de juiste vragen. Zo vindt een team zelf zijn verhaal, en staat iedereen achter de keuzes die volgen.</p></div>
+  <div class="sec__h"><div><p class="kick"><b>02</b> Merksessies</p><h2 class="rh" id="ses-h">Eerst begrijpen. Dan ontwerpen.</h2></div><p>Samen met Job van Stormlabel geef ik merksessies. Geen ontwerpen op tafel, wel een groot vel papier en de juiste vragen. Zo vindt een team zelf zijn verhaal, en staat iedereen achter de keuzes die volgen.</p></div>
   <ol class="flow rv">
     <li><b>Wie zijn jullie?</b><span>Waar staat de organisatie voor en wat maakt haar anders.</span></li>
     <li><b>Waar zijn jullie trots op?</b><span>Wat mag nooit verloren gaan, ook na een nieuw merk.</span></li>
@@ -228,15 +262,12 @@ h3{font-weight:500;font-size:clamp(34px,4.4vw,68px);letter-spacing:-.04em;line-h
 
 <style>
 .ai{position:relative;overflow-x:clip}
-.aihead{position:relative;text-align:center;padding:clamp(60px,9vw,140px) 0 clamp(40px,6vw,90px)}
+.aihead{position:relative;text-align:center;min-height:110vh;display:flex;flex-direction:column;justify-content:center;padding:clamp(60px,9vw,140px) 0}
 .aihead h2{font-size:clamp(46px,8.4vw,150px);position:relative;z-index:2}
 .aihead p{color:#CFCDC8;max-width:52ch;margin:22px auto 0;position:relative;z-index:2}
-.float{position:absolute;z-index:1;width:clamp(150px,18vw,260px);border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 60px -20px rgba(0,0,0,.7);background:var(--panel);will-change:transform}
+.float{position:absolute;left:50%;top:50%;z-index:1;width:clamp(150px,16vw,240px);margin:0;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 60px -20px rgba(0,0,0,.8);background:var(--panel);will-change:transform,opacity;opacity:0}
 .float img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
 .float span{display:block;font-size:12px;padding:8px 12px;color:#CFCDC8}
-.float.c1{left:2%;top:8%;rotate:-6deg}
-.float.c2{right:3%;top:4%;rotate:5deg}
-.float.c3{right:9%;bottom:-4%;rotate:-3deg}
 @media (max-width:860px){.float{display:none}}
 .bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
 .b{padding:clamp(20px,2.4vw,30px);display:flex;flex-direction:column;gap:16px;overflow:hidden;position:relative}
@@ -264,8 +295,8 @@ h3{font-weight:500;font-size:clamp(34px,4.4vw,68px);letter-spacing:-.04em;line-h
 <section class="sec wrap ai" id="ai" aria-labelledby="ai-h">
   <p class="kick" style="text-align:center"><b>03</b> Bouwen met AI</p>
   <div class="aihead">
-    <figure class="float c1" data-depth="0.12"><img src="/assets/img/pj2/bl-check.jpg" alt="Boost Check" width="1440" height="900" loading="lazy"><span>Boost Check</span></figure><figure class="float c2" data-depth="0.2"><img src="/assets/img/intercartrading-koplamp.jpg" alt="Inter Car Trading" width="1400" height="933" loading="lazy"><span>Inter Car Trading</span></figure><figure class="float c3" data-depth="0.08"><img src="/assets/img/pj2/bl-home.jpg" alt="boostlab-agency.nl" width="1440" height="900" loading="lazy"><span>boostlab-agency.nl</span></figure>
-    <h2 id="ai-h">Ik ontwerp het.<br>En ik bouw het.</h2>
+    <figure class="float" style="--tx:-34;--ty:-22;--tr:-7" aria-hidden="true"><img src="/assets/img/pj2/bl-check.jpg" alt="" width="1440" height="900" loading="lazy"><span>Boost Check</span></figure><figure class="float" style="--tx:33;--ty:-24;--tr:6" aria-hidden="true"><img src="/assets/img/intercartrading-koplamp.jpg" alt="" width="1400" height="933" loading="lazy"><span>Inter Car Trading</span></figure><figure class="float" style="--tx:-31;--ty:22;--tr:5" aria-hidden="true"><img src="/assets/img/pj2/bl-home.jpg" alt="" width="1440" height="900" loading="lazy"><span>boostlab-agency.nl</span></figure><figure class="float" style="--tx:31;--ty:20;--tr:-5" aria-hidden="true"><img src="/assets/img/pj2/ag12.jpg" alt="" width="1600" height="1132" loading="lazy"><span>St. Agnes</span></figure><figure class="float" style="--tx:-6;--ty:-33;--tr:3" aria-hidden="true"><img src="/assets/img/pj2/c2-21.jpg" alt="" width="1600" height="1132" loading="lazy"><span>De Cocon</span></figure><figure class="float" style="--tx:8;--ty:33;--tr:-3" aria-hidden="true"><img src="/assets/img/pj2/mon-38.jpg" alt="" width="1600" height="826" loading="lazy"><span>Mondiaen</span></figure>
+    <h2 class="rh" id="ai-h">Ik ontwerp het.<br>En ik bouw het.</h2>
     <p>Ik werk dagelijks met Claude. Niet alleen om sneller te werken, maar om dingen te maken die ik vroeger aan een developer moest vragen: websites, interactieve tools en automatiseringen die mijn werk overnemen.</p>
   </div>
   <div class="bento">
@@ -305,7 +336,7 @@ h3{font-weight:500;font-size:clamp(34px,4.4vw,68px);letter-spacing:-.04em;line-h
 @media (max-width:860px){.ent{grid-template-columns:1fr}}
 </style>
 <section class="sec wrap" id="ondernemen" aria-labelledby="ond-h">
-  <div class="sec__h"><div><p class="kick"><b>04</b> Ondernemen</p><h2 id="ond-h">Zelf iets opbouwen.</h2></div><p>Ik weet hoe het is om een merk vanaf nul neer te zetten en er klanten mee te winnen. Dat neem ik mee in elk project.</p></div>
+  <div class="sec__h"><div><p class="kick"><b>04</b> Ondernemen</p><h2 class="rh" id="ond-h">Zelf iets opbouwen.</h2></div><p>Ik weet hoe het is om een merk vanaf nul neer te zetten en er klanten mee te winnen. Dat neem ik mee in elk project.</p></div>
   <div class="ent">
     <article class="panel rv wide"><p class="kick">Eigen studio, sinds 2025</p><h3>Boost Lab Agency</h3><p>Mijn studio in Tilburg voor merken en websites voor ondernemers. Ik doe alles zelf: van het merk en de website van de studio tot Google Ads, acquisitie en het werk voor klanten.</p><img src="/assets/img/pj2/bl-home.jpg" alt="Boost Lab Agency website" width="1440" height="900" loading="lazy"></article>
     <article class="panel rv"><p class="kick">Eigen kledinglabel, 2021 tot 2025</p><h3>INTERLUDE</h3><p>Concept, naam, identiteit, labels, verpakking en fotografie. Een merk vanaf het eerste idee, met rust en eenvoud als uitgangspunt.</p><div class="pics2"><img src="/assets/img/case-interlude.jpg" alt="INTERLUDE campagnebeeld" width="683" height="1024" loading="lazy"><img src="/assets/img/case-interlude-2.jpg" alt="INTERLUDE fotografie" width="683" height="1024" loading="lazy"><img src="/assets/img/case-interlude-3.jpg" alt="INTERLUDE label en verpakking" width="819" height="1024" loading="lazy"></div><a href="/cases/interlude/" style="font-size:14px">Bekijk de case &rarr;</a></article>
@@ -328,7 +359,7 @@ h3{font-weight:500;font-size:clamp(34px,4.4vw,68px);letter-spacing:-.04em;line-h
 @media (max-width:860px){.cm{grid-template-columns:1fr}}
 </style>
 <section class="sec wrap" id="klanten" aria-labelledby="kl-h">
-  <div class="sec__h"><div><p class="kick"><b>05</b> Klantwerk</p><h2 id="kl-h">Voor klanten gemaakt.</h2></div><p>Verpakkingen, campagnes, identiteiten en websites voor ondernemers, via mijn studio. Klik door voor de volledige case.</p></div>
+  <div class="sec__h"><div><p class="kick"><b>05</b> Klantwerk</p><h2 class="rh" id="kl-h">Voor klanten gemaakt.</h2></div><p>Verpakkingen, campagnes, identiteiten en websites voor ondernemers, via mijn studio. Klik door voor de volledige case.</p></div>
   <div class="clients">
 <a class="cl rv" href="/cases/coca-cola/"><span class="climg"><img src="/assets/img/case-coca-cola.jpg" alt="Coca-Cola Europacific Partners" width="1600" height="1065" loading="lazy"></span><b>Coca-Cola Europacific Partners</b><span>Packaging en interne campagne</span></a>
 <a class="cl rv" href="/cases/fysiofit-hilvarenbeek/"><span class="climg"><img src="/assets/img/case-fysiofit.jpg" alt="FysioFit Hilvarenbeek" width="1024" height="768" loading="lazy"></span><b>FysioFit Hilvarenbeek</b><span>Merk en website</span></a>
@@ -359,7 +390,7 @@ h3{font-weight:500;font-size:clamp(34px,4.4vw,68px);letter-spacing:-.04em;line-h
 @media (max-width:860px){.over,.cv{grid-template-columns:1fr}}
 </style>
 <section class="sec wrap" id="over" aria-labelledby="over-h">
-  <div class="sec__h"><div><p class="kick"><b>06</b> Over</p><h2 id="over-h">Hoi, ik ben Jip.</h2></div></div>
+  <div class="sec__h"><div><p class="kick"><b>06</b> Over</p><h2 class="rh" id="over-h">Hoi, ik ben Jip.</h2></div></div>
   <div class="over">
     <p class="lead2">Ik studeerde Communication &amp; Multimedia Design aan Avans en werk op het snijvlak van merk, ontwerp en techniek.</p>
     <div class="txt">
@@ -393,7 +424,7 @@ h3{font-weight:500;font-size:clamp(34px,4.4vw,68px);letter-spacing:-.04em;line-h
 .foot .mail:hover{color:var(--acc)}
 .foot .row{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 28px;margin-top:22px;font-size:14px;color:#CFCDC8}
 .foot .row a:hover{color:#fff}
-.foot .word{margin-top:clamp(50px,7vw,100px);font-weight:600;font-size:clamp(44px,12.4vw,210px);letter-spacing:-.065em;line-height:.8;white-space:nowrap;background:linear-gradient(180deg,#fff 10%,rgba(255,255,255,.08));-webkit-background-clip:text;background-clip:text;color:transparent;transform:translateY(.12em)}
+.foot .word{will-change:transform;margin-top:clamp(50px,7vw,100px);font-weight:600;font-size:clamp(44px,12.4vw,210px);letter-spacing:-.065em;line-height:.8;white-space:nowrap;background:linear-gradient(180deg,#fff 10%,rgba(255,255,255,.08));-webkit-background-clip:text;background-clip:text;color:transparent;transform:translateY(.12em)}
 .consent-bar{position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:9999;max-width:540px;margin-inline:auto;padding:16px 18px;background:rgba(24,24,27,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--ink);border:1px solid var(--line);border-radius:20px;font-size:14px;line-height:1.5}
 .consent-bar p{margin:0 0 12px}
 .consent-bar__actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
@@ -444,11 +475,7 @@ new IntersectionObserver(es => es.forEach(x => run = x.isIntersecting)).observe(
 
 /* 2. Tekst licht woord voor woord op tijdens scrollen */
 const mf = document.getElementById('mf');
-const acc = mf.querySelector('.acc-src'), accText = acc ? acc.textContent : '';
-if (acc) acc.remove();
-const words = mf.textContent.trim().split(/\s+/);
-mf.innerHTML = words.map(w => `<span class="w">${w}</span>`).join(' ') + (accText ? ' ' + accText.split(/\s+/).map(w => `<span class="w acc">${w}</span>`).join(' ') : '');
-const ws = [...mf.querySelectorAll('.w')];
+const ws = [...mf.querySelectorAll('.w, .pill')];
 function lightUp() {
   const r = mf.getBoundingClientRect(), vh = innerHeight;
   const p = Math.min(1, Math.max(0, (vh * 0.85 - r.top) / (r.height + vh * 0.35)));
@@ -457,9 +484,9 @@ function lightUp() {
 }
 addEventListener('scroll', lightUp, { passive: true }); lightUp();
 
-/* 3. Panelen verschijnen bij binnenkomst */
+/* 3. Panelen en koppen verschijnen bij binnenkomst */
 const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { rootMargin: '0px 0px -8% 0px' });
-document.querySelectorAll('.rv').forEach(el => reduce ? el.classList.add('in') : io.observe(el));
+document.querySelectorAll('.rv, .rh').forEach(el => reduce ? el.classList.add('in') : io.observe(el));
 
 /* 4. Stappen per traject (tabs met pijltjestoetsen) */
 document.querySelectorAll('.proc').forEach(proc => {
@@ -480,13 +507,46 @@ document.querySelectorAll('.proc').forEach(proc => {
   });
 });
 
-/* 5. Zwevende kaarten bewegen mee met scrollen */
+/* 5. Kaarten vliegen van buiten naar de kop terwijl je scrolt */
 const fl = [...document.querySelectorAll('.float')], head = document.querySelector('.aihead');
-function par() {
-  const r = head.getBoundingClientRect(), c = r.top + r.height / 2 - innerHeight / 2;
-  fl.forEach(f => f.style.transform = `translateY(${Math.max(-70, Math.min(70, -c * parseFloat(f.dataset.depth)))}px)`);
+const ease = x => 1 - Math.pow(1 - x, 3);
+function fly() {
+  const r = head.getBoundingClientRect(), vh = innerHeight;
+  const raw = (vh - r.top) / (vh * 0.95);
+  const p = reduce ? 1 : ease(Math.min(1, Math.max(0, raw)));
+  const drift = Math.max(0, raw - 1) * 40;
+  fl.forEach((f, i) => {
+    const tx = +f.style.getPropertyValue('--tx'), ty = +f.style.getPropertyValue('--ty'), tr = +f.style.getPropertyValue('--tr');
+    const k = 1 - p, x = tx * (1 + 1.6 * k), y = ty * (1 + 1.6 * k) - drift * (0.6 + (i % 3) * 0.3), rot = tr * (1 + 3 * k), sc = 0.55 + 0.45 * p;
+    f.style.transform = `translate(-50%,-50%) translate(${x}vw,${y}vh) rotate(${rot}deg) scale(${sc})`;
+    f.style.opacity = Math.min(1, p * 1.6);
+  });
 }
-if (!reduce) { addEventListener('scroll', par, { passive: true }); par(); }
+addEventListener('scroll', fly, { passive: true }); addEventListener('resize', fly); fly();
+
+/* 7. Trajectpanelen groeien mee als ze in beeld komen */
+const grows = [...document.querySelectorAll('.case')];
+function grow() {
+  const vh = innerHeight;
+  grows.forEach(g => {
+    const r = g.getBoundingClientRect(), p = reduce ? 1 : Math.min(1, Math.max(0, (vh - r.top) / (vh * 0.6)));
+    g.style.transform = `scale(${0.9 + 0.1 * ease(p)})`; g.style.opacity = 0.35 + 0.65 * p;
+  });
+}
+addEventListener('scroll', grow, { passive: true }); grow();
+
+/* 8. Woordmerk onderaan schuift omhoog */
+const word = document.querySelector('.foot .word');
+function rise() {
+  const r = word.getBoundingClientRect(), p = reduce ? 1 : Math.min(1, Math.max(0, (innerHeight - r.top) / (r.height * 1.6)));
+  word.style.transform = `translateY(${(1 - ease(p)) * 60 + 12}%)`;
+}
+addEventListener('scroll', rise, { passive: true }); rise();
+
+/* 9. Intro: bolletjes vormen het beeldmerk, daarna komt de pagina binnen */
+const ld = document.querySelector('.loader');
+if (reduce) document.body.classList.add('ready');
+else { requestAnimationFrame(() => setTimeout(() => ld.classList.add('go'), 80)); setTimeout(() => document.body.classList.add('ready'), 2200); }
 
 /* 6. Gloed onderaan volgt de muis */
 const foot = document.querySelector('.foot');
