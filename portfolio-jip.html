@@ -544,7 +544,8 @@ function draw() {
       if (hov > 0.01) {
         const dx = cx + x - mx, dy = yy - my, sg = R * 0.42;
         const f = Math.exp(-(dx * dx + dy * dy) / (sg * sg)) * hov;
-        yy += Math.tanh(dy / (sg * 0.35)) * f * R * 0.16 + Math.sin(dx * 0.045 - t * 6) * f * R * 0.03 * (0.4 + energy);
+        const dist = Math.hypot(dx, dy);
+        yy += Math.tanh(dy / (sg * 0.35)) * f * R * 0.16 + Math.sin(dist * 0.05 - t * 9) * Math.exp(-dist / (R * 0.7)) * hov * R * 0.045;
       }
       x === -half ? ctx.moveTo(cx + x, yy) : ctx.lineTo(cx + x, yy);
     }
@@ -555,7 +556,7 @@ function draw() {
 }
 function loop() {
   if (run) {
-    hov += (hovT - hov) * 0.06; energy *= 0.965;
+    hov += (hovT - hov) * 0.06; energy = Math.max(energy * 0.965, hov * 0.55);
     mx += (tx - mx) * 0.12; my += (ty - my) * 0.12;
     t += 0.012 + energy * 0.03; draw();
   }
