@@ -520,7 +520,6 @@ hero.addEventListener('pointermove', ev => {
   if (tx > -9000) energy = Math.min(1, energy + Math.hypot(nx - tx, ny - ty) / 900);
   else { mx = nx; my = ny; }
   tx = nx; ty = ny; hovT = 1;
-  if (reduce) draw();
 });
 hero.addEventListener('pointerleave', () => { hovT = 0; });
 function size() { W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
@@ -555,14 +554,14 @@ function draw() {
   }
 }
 function loop() {
-  if (run) {
+  if (run && (!reduce || hovT || hov > 0.01 || energy > 0.01)) {
     hov += (hovT - hov) * 0.06; energy = Math.max(energy * 0.965, hov * 0.55);
     mx += (tx - mx) * 0.12; my += (ty - my) * 0.12;
     t += 0.012 + energy * 0.03; draw();
   }
   requestAnimationFrame(loop);
 }
-draw(); if (!reduce) requestAnimationFrame(loop);
+draw(); requestAnimationFrame(loop);
 new IntersectionObserver(es => es.forEach(x => run = x.isIntersecting)).observe(cv);
 
 /* 2. Regels van het manifest schuiven omhoog (via de observer hieronder) */
