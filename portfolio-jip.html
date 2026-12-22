@@ -102,20 +102,21 @@ body.ready .fadeup{opacity:1;transform:none}
 .hero h1{font-weight:500;font-size:clamp(52px,10.4vw,176px);letter-spacing:-.06em;line-height:.88;text-shadow:0 10px 60px rgba(0,0,0,.35)}
 
 .hero p.sub{margin:28px auto 0;max-width:46ch;color:#CFCDC8;font-size:clamp(16px,1.3vw,19px)}
-.hero .portrait.fadeup{transition-delay:.7s}
+.avatar{width:clamp(84px,8vw,112px);aspect-ratio:1;margin:0 auto 24px;border-radius:50%;overflow:hidden;position:relative;background:radial-gradient(circle at 50% 75%,rgba(255,91,20,.55),#1a1a1d 70%);box-shadow:0 0 0 1px rgba(255,255,255,.12),0 0 0 6px rgba(11,11,12,.6),0 0 0 7px rgba(255,91,20,.45),0 20px 50px -10px rgba(255,91,20,.45)}
+.avatar img{position:absolute;left:50%;top:6%;width:150%;max-width:none;height:auto;transform:translateX(-49%)}
 .portrait{position:absolute;right:var(--gut);bottom:0;width:min(23vw,300px);z-index:-1;opacity:.95;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent);mask-image:linear-gradient(180deg,#000 70%,transparent)}
 .scrollhint{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font-size:12px;color:var(--grey);display:flex;flex-direction:column;align-items:center;gap:8px}
 .scrollhint i{width:1px;height:34px;background:linear-gradient(var(--grey),transparent);animation:drip 2s infinite}
 @keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-@media (max-width:860px){.portrait{position:relative;right:auto;width:62vw;max-width:300px;margin:34px auto 0;opacity:1}.hero{place-items:end center}}
+
 </style>
 <section class="hero" aria-label="Introductie">
   <canvas id="wave" aria-hidden="true"></canvas>
   <div class="hero__in">
+    <div class="avatar fadeup"><img src="/assets/img/portfolio-jip/jip-portret.webp" alt="Portret van Jip Sanders van Well" width="998" height="958"></div>
     <p class="kick fadeup">Marketing- en communicatiespecialist uit Tilburg</p>
     <h1><span class="ln"><span>Jip</span></span><span class="ln"><span>Sanders van Well</span></span></h1>
     <p class="sub fadeup">Sinds 2022 bij Mondiaen, waar ik de nieuwe huisstijl invoerde en campagnes, PR en rebrandings verzorg voor de organisatie en de locaties. Branding is mijn specialisme. Daarnaast heb ik mijn eigen studio, Boost Lab Agency.</p>
-    <img src="/assets/img/portfolio-jip/jip-portret.webp" alt="Portret van Jip Sanders van Well" width="998" height="958" class="portrait fadeup">
   </div>
   <span class="scrollhint" aria-hidden="true">Scroll<i></i></span>
 </section>
@@ -512,13 +513,23 @@ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* 1. Gloeiende golfvorm in de hero */
 const cv = document.getElementById('wave'), ctx = cv.getContext('2d');
 let W = 0, H = 0, dpr = Math.min(devicePixelRatio || 1, 2), t = 0, run = true;
+const hero = cv.parentElement;
+let mx = -9999, my = -9999, tx = -9999, ty = -9999, hov = 0, hovT = 0, energy = 0;
+hero.addEventListener('pointermove', ev => {
+  const r = cv.getBoundingClientRect(), nx = ev.clientX - r.left, ny = ev.clientY - r.top;
+  if (tx > -9000) energy = Math.min(1, energy + Math.hypot(nx - tx, ny - ty) / 900);
+  else { mx = nx; my = ny; }
+  tx = nx; ty = ny; hovT = 1;
+  if (reduce) draw();
+});
+hero.addEventListener('pointerleave', () => { hovT = 0; });
 function size() { W = cv.clientWidth; H = cv.clientHeight; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
 size(); addEventListener('resize', size);
 function draw() {
   ctx.clearRect(0, 0, W, H);
   const cx = W / 2, cy = H * 0.5, R = Math.min(W, H) * 0.36;
   const g = ctx.createRadialGradient(cx, cy, 0, cx, cy, R * 1.6);
-  g.addColorStop(0, 'rgba(255,91,20,0.22)'); g.addColorStop(1, 'rgba(255,91,20,0)');
+  g.addColorStop(0, `rgba(255,91,20,${0.22 + hov * 0.08 + energy * 0.12})`); g.addColorStop(1, 'rgba(255,91,20,0)');
   ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
   const lines = 46;
   for (let i = 0; i < lines; i++) {
@@ -528,15 +539,28 @@ function draw() {
     ctx.beginPath();
     for (let x = -half; x <= half; x += 6) {
       const u = x / half;
-      const yy = y0 + Math.sin(u * 3.1 + t * 1.1 + k * 6) * R * 0.09 * (1 - u * u) + Math.sin(u * 7 - t * 0.7 + k * 3) * R * 0.025;
+      const amp = 1 + energy * 1.4 + hov * 0.25;
+      let yy = y0 + Math.sin(u * 3.1 + t * 1.1 + k * 6) * R * 0.09 * amp * (1 - u * u) + Math.sin(u * 7 - t * 0.7 + k * 3) * R * 0.025 * amp;
+      if (hov > 0.01) {
+        const dx = cx + x - mx, dy = yy - my, sg = R * 0.42;
+        const f = Math.exp(-(dx * dx + dy * dy) / (sg * sg)) * hov;
+        yy += Math.tanh(dy / (sg * 0.35)) * f * R * 0.16 + Math.sin(dx * 0.045 - t * 6) * f * R * 0.03 * (0.4 + energy);
+      }
       x === -half ? ctx.moveTo(cx + x, yy) : ctx.lineTo(cx + x, yy);
     }
-    const a = 0.16 + 0.55 * Math.pow(Math.sin(k * Math.PI), 2);
+    const a = Math.min(1, (0.16 + 0.55 * Math.pow(Math.sin(k * Math.PI), 2)) * (1 + energy * 0.5));
     ctx.strokeStyle = `rgba(${255},${Math.round(70 + 90 * k)},${Math.round(20 + 30 * k)},${a})`;
     ctx.lineWidth = 1.2; ctx.stroke();
   }
 }
-function loop() { if (run) { t += 0.012; draw(); } requestAnimationFrame(loop); }
+function loop() {
+  if (run) {
+    hov += (hovT - hov) * 0.06; energy *= 0.965;
+    mx += (tx - mx) * 0.12; my += (ty - my) * 0.12;
+    t += 0.012 + energy * 0.03; draw();
+  }
+  requestAnimationFrame(loop);
+}
 draw(); if (!reduce) requestAnimationFrame(loop);
 new IntersectionObserver(es => es.forEach(x => run = x.isIntersecting)).observe(cv);
 
