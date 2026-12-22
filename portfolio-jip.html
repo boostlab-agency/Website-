@@ -80,11 +80,14 @@ body.ready .fadeup{opacity:1;transform:none}
 .nav a:hover{background:rgba(255,255,255,.07);color:#fff}
 .nav a.mail{background:var(--ink);color:#111;font-weight:500;margin-left:4px}
 .nav a.mail:hover{background:#fff}
-@media (max-width:620px){.nav a:not(.mail):nth-of-type(n+4){display:none}.nav{font-size:13px}.nav a{padding:8px 10px}}
+.nav a{white-space:nowrap;position:relative;flex:none}
+.nav a.on{background:rgba(255,255,255,.08);color:#fff}
+.nav a.on::after{content:'';position:absolute;left:50%;bottom:3px;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:var(--acc);box-shadow:0 0 8px var(--acc)}
+@media (max-width:1000px){.nav{max-width:calc(100vw - 20px);overflow-x:auto;scrollbar-width:none;font-size:13px}.nav::-webkit-scrollbar{display:none}.nav a{padding:8px 11px}.nav .dot{flex:none}}
 </style>
 <nav class="nav" aria-label="Pagina">
   <a class="dot" href="#top" aria-label="Naar boven"></a>
-  <a href="#werk">Mondiaen</a><a href="#sessies">Presenteren</a><a href="#ai">AI</a><a href="#over">Over</a>
+  <a href="#doen">Wat ik doe</a><a href="#werk">Projecten</a><a href="#sessies">Presenteren</a><a href="#ai">Werken met AI</a><a href="#ondernemen">Ondernemen</a><a href="#klanten">Klantwerk</a><a href="#over">Over mij</a>
   <a class="mail" href="mailto:jip@boostlab-agency.nl?subject=Portfolio">Contact</a>
 </nav>
 
@@ -137,7 +140,7 @@ body.ready .fadeup{opacity:1;transform:none}
 @media (max-width:560px){.does{grid-template-columns:1fr}.doi{margin-bottom:18px}}
 @media (prefers-reduced-motion:reduce){.doi svg *{stroke-dashoffset:0}}
 </style>
-<section class="manifest wrap" aria-labelledby="doe-h">
+<section class="manifest wrap" id="doen" aria-labelledby="doe-h">
   <div class="sec__h"><div><p class="kick">Wat ik doe</p><h2 class="rh" id="doe-h">Marketing, communicatie en merk.</h2></div><p>Bij Mondiaen werk ik in een klein team marketing en communicatie, dus ik doe veel verschillende dingen. Een overzicht.</p></div>
   <div class="does">
 <div class="do rv"><span class="doi"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="5" width="22" height="22" rx="5"/><path d="M5 13h22M13 13v14"/></svg></span><h3>Merk neerzetten en bewaken</h3><p>De nieuwe huisstijl ingevoerd in de hele organisatie, met brandbook, sjablonen en logo&#x27;s voor 22 scholen.</p></div>
@@ -538,6 +541,14 @@ draw(); if (!reduce) requestAnimationFrame(loop);
 new IntersectionObserver(es => es.forEach(x => run = x.isIntersecting)).observe(cv);
 
 /* 2. Regels van het manifest schuiven omhoog (via de observer hieronder) */
+
+/* Navigatie: actieve sectie oplichten */
+const navLinks = [...document.querySelectorAll('.nav a[href^="#"]:not(.dot)')];
+const spy = new IntersectionObserver(es => es.forEach(x => {
+  if (!x.isIntersecting) return;
+  navLinks.forEach(a => { const on = a.getAttribute('href') === '#' + x.target.id; a.classList.toggle('on', on); if (on && innerWidth < 1000) { const n = a.parentElement; n.scrollTo({ left: a.offsetLeft - n.clientWidth / 2 + a.offsetWidth / 2, behavior: 'smooth' }); } });
+}), { rootMargin: '-45% 0px -50% 0px' });
+navLinks.forEach(a => { const t = document.querySelector(a.getAttribute('href')); if (t) spy.observe(t); });
 
 /* 3. Panelen en koppen verschijnen bij binnenkomst */
 const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { rootMargin: '0px 0px -8% 0px' });
